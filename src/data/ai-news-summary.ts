@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-11-29",
+  "title": "AI新闻 | 特朗普要求用SI指代人工智能 + 数据中心建设加剧美国建筑用工荒 + 联想6999元外骨骼机器人开售",
+  "summary": "特朗普在社交平台发文称，美国证券交易委员会主席保罗·阿特金斯很快会出台规定，强制要求将人工智能称作超级智能；美国总统特朗普此前表示，美国企业若在美国境外建设数据中心，将会面临高额税收。 “有很多地区迫切想要引进数据中心，这些地方条件优越，能源供给充足，各项配套齐全；联想来酷外骨骼机器人行者 ONE 今日正式开售，售价 6999 元。这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景。",
+  "newsItems": [
+    {
+      "title": "特朗普称美国证交会很快将强制用SI指代人工智能",
+      "summary": "特朗普在社交平台发文称，美国证券交易委员会主席保罗·阿特金斯很快会出台规定，强制要求将人工智能称作超级智能。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml",
+      "titleEn": "Trump: SEC will soon mandate 'SI' as the term for AI",
+      "summaryEn": "In a social media post, Trump said SEC Chair Paul Atkins will soon issue a rule requiring artificial intelligence to be referred to as superintelligence."
+    },
+    {
+      "title": "美国AI数据中心建设热潮 加剧全美建筑劳动力紧张局面",
+      "summary": "美国总统特朗普此前表示，美国企业若在美国境外建设数据中心，将会面临高额税收。 “有很多地区迫切想要引进数据中心，这些地方条件优越，能源供给充足，各项配套齐全。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkaisqu8952572.shtml",
+      "titleEn": "AI data-center construction boom tightens US building labor market",
+      "summaryEn": "The surge in data-center projects is straining construction crews nationwide. Trump has warned of heavy taxes on US firms that build data centers abroad, while promoting regions with ample energy and infrastructure."
+    },
+    {
+      "title": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
+      "summary": "联想来酷外骨骼机器人行者 ONE 今日正式开售，售价 6999 元。这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景…",
+      "source": "IT之家",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.ithome.com/1/034/015.htm",
+      "titleEn": "Lenovo Laiku Walker One exoskeleton launches at 6,999 yuan",
+      "summaryEn": "The wearable walking aid weighs 1.8kg with a magnesium alloy frame and targets elderly mobility, hiking and stair climbing. Dual hip drives deliver 19N·m per side and 900W peak power, with 45% or better walking assistance efficiency."
+    },
+    {
+      "title": "《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素",
+      "summary": "11 月 27 日，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/033/986.htm",
+      "titleEn": "Black Myth: Wukong producer says AI detaches intelligence from the body",
+      "summaryEn": "Game Science CEO Feng Ji published an 8,000-word essay arguing that AI is redrawing a boundary unchanged for centuries, turning intelligence into a capital factor independent of physical bodies for the first time."
+    },
+    {
+      "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+      "summary": "一个AI应用从想法到落地，往往要跨过不少门槛：从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。",
+      "source": "雷锋网",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
+      "titleEn": "Gongji Computing cloud platform covers full AI training and inference pipeline",
+      "summaryEn": "The platform aims to remove the friction between an AI idea and deployment, bundling compute resources, runtime environments, data storage and task scheduling for training, fine-tuning and inference."
+    }
+  ],
+  "comment": "三条新闻指向同一件事：AI 正从软件溢出到制度、劳动力和硬件身体。改称呼是抢定义权，抢工人是算力落地成本，6999 元外骨骼则是 AI 走进日常消费的第一个价格锚。",
+  "titleEn": "AI News | Trump pushes 'SI' as the word for AI + Data-center boom strains US construction labor + Lenovo's 6,999-yuan exoskeleton goes on sale",
+  "summaryEn": "Trump says the SEC will soon require AI to be called 'superintelligence,' a move that reframes the debate over how the technology is governed. Meanwhile, the rush to build AI data centers is tightening the US construction labor market. In China, Lenovo's Laiku brand has put a 1.8kg wearable exoskeleton on sale for 6,999 yuan, aimed at elderly users and hikers.",
+  "commentEn": "All three stories show AI spilling out of software into institutions, labor and hardware. Renaming it is a fight over definitions, the scramble for construction crews is the real cost of compute, and a 6,999-yuan exoskeleton is the first consumer price anchor for AI that touches the body."
+},
+{
   "date": "2026-11-28",
   "title": "AI新闻 | 脑癌治疗新希望：加州理工学院研发纳米机器人 Br… + iOS 27.3 前瞻苹果 AI 限额 + 迪士尼首席技术官在AI初创公司破产案中收到传票",
   "summary": "当地时间 27 日，据外媒 TechSpot 报道，加州理工学院研究人员开发出一种能够随血液循环、将药物送入大脑的纳米机器人 BrainBot；技术博主 @itspdfu 于 11 月 26 日在 X 平台发布长推文，通过挖掘 iOS 27.3 Beta 2 开发者预览版，发现了苹果 Siri AI 和多项 Apple Intelligence 功能的每日使用限额；Character Technologies的债权人委员会拟向该公司前首席执行官（现任华特迪士尼首席技术官）发出传票，这家传媒巨头正计划从这家娱乐AI初创企业授权部分知识产权。",
