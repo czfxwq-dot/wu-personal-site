@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-11-30",
+  "title": "AI新闻 | 铠侠涨7%领涨日股芯片 + 马斯克听闻RSA-2048被攻破 + 宇树机器人进门店卖车",
+  "summary": "随着对人工智能交易的担忧缓解，且美国科技股周五上涨后，日本股市走高。芯片相关股票领涨。铠侠上涨7%，东京电子涨4.1%，软银集团升3.7%；联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 台式整机新品锋 7000 锐龙版即将于今日 09:00 上市；当地时间11月29日，埃隆·马斯克在社交平台X上回复了一篇讨论“某家前沿AI实验室可能已攻破2048位RSA加密”的帖子，表示自己“从好几个人那里听说过这件事”（I‘ve heard this...。",
+  "newsItems": [
+    {
+      "title": "日经指数上涨1.5% 芯片股领涨 铠侠上涨7%",
+      "summary": "随着对人工智能交易的担忧缓解，且美国科技股周五上涨后，日本股市走高。芯片相关股票领涨。铠侠上涨7%，东京电子涨4.1%，软银集团升3.7%。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn8012218.shtml",
+      "titleEn": "Nikkei Rises 1.5% as Chip Stocks Lead, Kioxia Up 7%",
+      "summaryEn": "Japanese equities climbed as concerns over AI-related trades eased and US tech shares advanced. Chip names led gains, with Kioxia up 7%, Tokyo Electron 4.1% and SoftBank Group 3.7%."
+    },
+    {
+      "title": "斗战者锋 7000 锐龙版整机上市：9700X + NVIDIA 显卡，到手 8329.15 元起",
+      "summary": "联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 台式整机新品锋 7000 锐龙版即将于今日 09:00 上市。",
+      "source": "IT之家",
+      "category": "AI投融资",
+      "categoryEn": "AI Investment & Financing",
+      "url": "https://www.ithome.com/1/034/271.htm",
+      "titleEn": "Lenovo Lecoo Bellator Feng 7000 Ryzen Edition Listed from 8,329 Yuan",
+      "summaryEn": "Lenovo's Lecoo Bellator sub-brand launched the Feng 7000 Ryzen desktop, pairing a Ryzen 7 9700X with an NVIDIA GPU. The pre-built system starts at 8,329.15 yuan."
+    },
+    {
+      "title": "针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克回复称：从好几个人那里听说过这件事",
+      "summary": "当地时间11月29日，埃隆·马斯克在社交平台X上回复了一篇讨论“某家前沿AI实验室可能已攻破2048位RSA加密”的帖子，表示自己“从好几个人那里听说过这件事”（I‘ve heard this...",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcq8128529.shtml",
+      "titleEn": "Musk Says He Heard of Frontier Lab Breaking RSA-2048",
+      "summaryEn": "Responding on X to a post about a possible RSA-2048 encryption break by a frontier AI lab, Elon Musk said he had heard the claim from several people."
+    },
+    {
+      "title": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
+      "summary": "11 月 29 日，据财联社援引知情人士消息称，奕境汽车将与宇树科技展开战略合作，双方最快周一（IT之家注：11 月 30 日，今天）完成签约。",
+      "source": "IT之家",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.ithome.com/1/034/268.htm",
+      "titleEn": "Yijing Auto Said to Partner with Unitree, Robots to Help Sell Cars",
+      "summaryEn": "Yijing Auto is reportedly set to sign a strategic deal with Unitree as soon as Monday, putting robots in showrooms to assist with vehicle sales."
+    },
+    {
+      "title": "XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）",
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【观测】可观测性增强：观测面板 新增「会话信息」Tab，集中展示会话设置、会话统计、Token 用量、上下文已用及会话摘要等；会话观测面板同时支持观测会话消息与模型通讯，便于调试和优化Agent行为； 2、【交互】会话输入框调整：人机模式选项隐藏，非定时任务场景默认开启，...",
+      "source": "开源中国",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.oschina.net/news/503886",
+      "titleEn": "XXL-AI v1.8.0 Released with Observability and Long-Term Memory Upgrades",
+      "summaryEn": "The AI application development platform added a session-info tab for token usage and context tracking, improved agent debugging, and strengthened scheduled tasks and long-term memory."
+    }
+  ],
+  "comment": "市场先为AI算力买单，再为AI安全买单：芯片股回血的同时，RSA-2048传闻已让加密底座承压；而宇树卖车、斗战者整机降价，说明AI正从概念落到门店和桌面。",
+  "titleEn": "AI News | Kioxia Jumps 7% on Chip Rally + Musk Hears RSA-2048 Cracked + Unitree Robots to Sell Cars",
+  "summaryEn": "Japanese chip stocks led a 1.5% Nikkei gain as AI trade jitters eased, with Kioxia up 7%. Elon Musk said he had heard from several people about a frontier lab possibly breaking RSA-2048 encryption. Chinese automaker Yijing is reportedly teaming up with Unitree to put robots in showrooms as sales staff.",
+  "commentEn": "Capital is buying AI compute again, but the RSA-2048 rumor is a reminder that the same progress threatens the encryption everything runs on. Meanwhile robots selling cars and cheaper AI-ready desktops show AI moving from hype into storefronts and desks."
+},
+{
   "date": "2026-11-29",
   "title": "AI新闻 | 特朗普要求用SI指代人工智能 + 数据中心建设加剧美国建筑用工荒 + 联想6999元外骨骼机器人开售",
   "summary": "特朗普在社交平台发文称，美国证券交易委员会主席保罗·阿特金斯很快会出台规定，强制要求将人工智能称作超级智能；美国总统特朗普此前表示，美国企业若在美国境外建设数据中心，将会面临高额税收。 “有很多地区迫切想要引进数据中心，这些地方条件优越，能源供给充足，各项配套齐全；联想来酷外骨骼机器人行者 ONE 今日正式开售，售价 6999 元。这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景。",
