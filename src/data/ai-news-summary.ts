@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-01",
+  "title": "AI新闻 | Anthropic推迟新模型预训练 + 美债AI行情延续 + 逐际动力发布具身智能",
+  "summary": "在几个月前警告AI风险上升后，Anthropic和OpenAI的首席执行官再次呼吁立法者和业界限制人工智能开发；美国国债各期限品种周一涨跌互现，收益率曲线趋平，临近月末，短端和中段表现落后于长端品种。市场风险偏好升温，油价日内下跌，科技股上涨动能增强...；据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。",
+  "newsItems": [
+    {
+      "title": "Anthropic推迟下一代AI模型发布 OpenAI高管警告超级智能失控风险",
+      "summary": "在几个月前警告AI风险上升后，Anthropic和OpenAI的首席执行官再次呼吁立法者和业界限制人工智能开发。",
+      "source": "新浪财经",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmat2990436.shtml",
+      "titleEn": "Anthropic Delays Next-Gen Model as OpenAI Exec Warns of Superintelligence Risk",
+      "summaryEn": "After months of escalating warnings, the CEOs of Anthropic and OpenAI again urged lawmakers and industry to put limits on AI development."
+    },
+    {
+      "title": "美国债市：国债月底涨跌互现 短端表现落后 AI行情延续",
+      "summary": "美国国债各期限品种周一涨跌互现，收益率曲线趋平，临近月末，短端和中段表现落后于长端品种。市场风险偏好升温，油价日内下跌，科技股上涨动能增强...",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmaq3149821.shtml",
+      "titleEn": "US Treasuries Mixed at Month-End, Short End Lags as AI Rally Continues",
+      "summaryEn": "Yields across maturities diverged on Monday, flattening the curve as month-end trading left short and intermediate notes behind longer ones, while risk appetite rose, oil slipped and tech stocks gained."
+    },
+    {
+      "title": "逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网",
+      "summary": "据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。",
+      "source": "IT之家",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.ithome.com/1/034/730.htm",
+      "titleEn": "LimX Dynamics' Zhang Wei: Embodied AI Is Like the Internet in 2000",
+      "summaryEn": "Speaking at the company's LIMX DAY 2026 launch event in Shenzhen, founder Zhang Wei argued embodied intelligence now sits where portal-era internet stood in 2000."
+    },
+    {
+      "title": "Anthropic CEO 阿莫迪呼吁加强前沿 AI 监管，宣称已推迟下一代模型预训练、提升安全性",
+      "summary": "Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）发文，提出了 AI 立法的五项原则 —— 其中包括限制递归自我改进的速度，以确保人类始终掌握 AI 研发的主导权。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/034/727.htm",
+      "titleEn": "Anthropic CEO Amodei Calls for Frontier AI Rules, Says Next Model Pretraining Delayed",
+      "summaryEn": "Dario Amodei outlined five principles for AI legislation, including capping the pace of recursive self-improvement so humans keep control of AI research."
+    },
+    {
+      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+      "summary": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。",
+      "source": "极客公园",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "http://www.geekpark.net/news/374702",
+      "titleEn": "Tencent Takes Another Swing at Doubao in China's AI Entry-Point War",
+      "summaryEn": "With 419 million versus 37.33 million users, the head-on battle for China's AI gateway looks settled, pushing Tencent toward a surprise flanking move."
+    }
+  ],
+  "comment": "两家头部实验室一边推迟发布一边喊监管，说明安全已成为发布节奏的变量；而资本仍在为AI行情买单，具身智能创业者则把当下比作2000年门户混战——泡沫与机会同源，中小企业的窗口在于尽早把AI嵌进具体业务，而不是等模型定型。",
+  "titleEn": "AI News | Anthropic Delays Next Model + AI Trade Lifts Treasuries + LimX Unveils Embodied AI",
+  "summaryEn": "Anthropic pushed back pretraining of its next-generation model and its CEO laid out five principles for frontier AI legislation, echoing OpenAI's warnings about runaway superintelligence. Meanwhile, US Treasuries ended the month mixed as the AI-driven risk appetite persisted, with short maturities lagging. In Shenzhen, LimX Dynamics founder Zhang Wei compared embodied intelligence to the internet in the portal era of 2000, unveiling new products at its LIMX DAY 2026 event.",
+  "commentEn": "Two leading labs are delaying releases while calling for regulation, which tells you safety is now a scheduling variable, not a slogan. Capital keeps bidding up the AI trade, and embodied-AI founders liken this moment to the portal wars of 2000: bubbles and openings share the same root. For smaller firms, the window is to wire AI into concrete operations now, not wait for models to settle."
+},
+{
   "date": "2026-11-30",
   "title": "AI新闻 | 铠侠涨7%领涨日股芯片 + 马斯克听闻RSA-2048被攻破 + 宇树机器人进门店卖车",
   "summary": "随着对人工智能交易的担忧缓解，且美国科技股周五上涨后，日本股市走高。芯片相关股票领涨。铠侠上涨7%，东京电子涨4.1%，软银集团升3.7%；联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 台式整机新品锋 7000 锐龙版即将于今日 09:00 上市；当地时间11月29日，埃隆·马斯克在社交平台X上回复了一篇讨论“某家前沿AI实验室可能已攻破2048位RSA加密”的帖子，表示自己“从好几个人那里听说过这件事”（I‘ve heard this...。",
