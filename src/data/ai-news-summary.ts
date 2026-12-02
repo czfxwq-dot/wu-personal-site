@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-03",
+  "title": "AI新闻 | 参议员追问英伟达新加坡营收 + 谷歌Gemini 4压低实时延迟 + PICO发布分体式MR设备",
+  "summary": "美国资深民主党参议员正要求英伟达说明该公司为何调整来自新加坡实体的营收披露方式。这显示国会针对这家AI芯片巨头的调查进一步扩大；美股三大指数收盘涨跌不一。随着市场资金从人工智能及科技板块轮动至防御型和传统价值板块，道琼斯工业平均指数逆势收高，录得连续第七个交易日上涨...；12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。",
+  "newsItems": [
+    {
+      "title": "美国资深民主党参议员质疑英伟达调整营收披露方式",
+      "summary": "美国资深民主党参议员正要求英伟达说明该公司为何调整来自新加坡实体的营收披露方式。这显示国会针对这家AI芯片巨头的调查进一步扩大。",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhr2317722.shtml",
+      "titleEn": "Senior Democratic Senator Questions Nvidia's Shift in Revenue Reporting",
+      "summaryEn": "A veteran Democratic senator wants Nvidia to explain its changed disclosure of revenue booked through Singapore entities, signaling a broader congressional inquiry into the AI chip leader."
+    },
+    {
+      "title": "12月3日收盘：道指七连涨 科技股走弱纳指收跌 Anthropic再创收盘新高 市场聚焦非农就业报告",
+      "summary": "美股三大指数收盘涨跌不一。随着市场资金从人工智能及科技板块轮动至防御型和传统价值板块，道琼斯工业平均指数逆势收高，录得连续第七个交易日上涨...",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhn6501080.shtml",
+      "titleEn": "Dow Rises for Seventh Session as Tech Slips; Anthropic Hits Record Close",
+      "summaryEn": "US indexes diverged as money rotated from AI and tech names into defensive and value sectors, lifting the Dow for a seventh straight day while the Nasdaq fell ahead of the jobs report."
+    },
+    {
+      "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+      "summary": "12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。",
+      "source": "雷锋网",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+      "titleEn": "PICO Space Pro Debuts With Split Architecture for Spatial Intelligence",
+      "summaryEn": "PICO unveiled Space Pro in Beijing on December 2, a new split-design MR device aimed at delivering a fresh spatial-intelligence experience."
+    },
+    {
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+      "summary": "谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/036/051.htm",
+      "titleEn": "Google Ships Gemini 4 Live and Translate With Far Lower Latency",
+      "summaryEn": "Google released Gemini 4 Live and Gemini 4 Live Translate, cutting real-time interaction lag and making voice conversation and live translation sound more natural, with 2,000+ preset voices added."
+    },
+    {
+      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+      "summary": "据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/036/048.htm",
+      "titleEn": "Man Threatens to Bomb Anthropic HQ in Claude Chat; FBI Tips Off Korean Police",
+      "summaryEn": "Korean police dispatched officers and stood by a tactical unit at a man's apartment in Namyangju, Gyeonggi Province, after the FBI relayed a threat made during a Claude conversation to blow up Anthropic's headquarters."
+    }
+  ],
+  "comment": "资本已在从AI概念股撤向防御板块，而华盛顿盯上英伟达的账本、谷歌把战场拉回语音交互、PICO押注硬件入口——泡沫退潮时，真正能落地的场景才见分晓。",
+  "titleEn": "AI News | Senator Presses Nvidia on Singapore Revenue + Google's Gemini 4 Cuts Latency + PICO Unveils Split-Design MR Headset",
+  "summaryEn": "A senior Democratic senator is demanding answers on why Nvidia reworked how it reports revenue from Singapore entities, widening a congressional probe into the chip giant. Google rolled out Gemini 4 Live and Live Translate, sharply cutting real-time latency and adding over 2,000 preset voices. Meanwhile PICO launched Space Pro, a split-architecture MR headset, as US tech stocks slipped and the Dow notched a seventh straight gain.",
+  "commentEn": "Money is rotating out of AI hype and into defensive stocks, even as Washington probes Nvidia's books, Google refocuses on voice and PICO bets on a hardware gateway. When the froth recedes, only use cases that actually ship will matter."
+},
+{
   "date": "2026-12-02",
   "title": "AI新闻 | 盖茨特努斯悼念巴菲特 + 英伟达开源OpenShell智能体安全工具 + 智元机器人融资数十亿估值超600亿",
   "summary": "北京时间今天（2 日）上午，微软联合创始人比尔 · 盖茨在 X 平台发文悼念巴菲特：他是我生命中最重要的人之一；美国东部时间 12 月 1 日下午 14 点 50 分（北京时间 12 月 2 日凌晨 3 点 50 分）召开的 NVIDIA GTC 华盛顿特区大会上，英伟达企业及边缘计算部门副总裁兼总经理贾斯廷 · 博伊塔诺（Justin Boitano）发表关于智能体安全与信任的主题演讲；12月1日，智元机器人称近期已经完成新一轮融资，融资规模达数十亿元，公司最新估值已超过600亿元。",
