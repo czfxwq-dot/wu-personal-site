@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-02",
+  "title": "AI新闻 | 盖茨特努斯悼念巴菲特 + 英伟达开源OpenShell智能体安全工具 + 智元机器人融资数十亿估值超600亿",
+  "summary": "北京时间今天（2 日）上午，微软联合创始人比尔 · 盖茨在 X 平台发文悼念巴菲特：他是我生命中最重要的人之一；美国东部时间 12 月 1 日下午 14 点 50 分（北京时间 12 月 2 日凌晨 3 点 50 分）召开的 NVIDIA GTC 华盛顿特区大会上，英伟达企业及边缘计算部门副总裁兼总经理贾斯廷 · 博伊塔诺（Justin Boitano）发表关于智能体安全与信任的主题演讲；12月1日，智元机器人称近期已经完成新一轮融资，融资规模达数十亿元，公司最新估值已超过600亿元。",
+  "newsItems": [
+    {
+      "title": "微软联合创始人比尔 · 盖茨发文悼念巴菲特：我生命中最重要的人之一",
+      "summary": "北京时间今天（2 日）上午，微软联合创始人比尔 · 盖茨在 X 平台发文悼念巴菲特：他是我生命中最重要的人之一。",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/035/409.htm",
+      "titleEn": "Bill Gates mourns Buffett: one of the most important people in my life",
+      "summaryEn": "The Microsoft co-founder posted on X that Warren Buffett was among the most important people in his life."
+    },
+    {
+      "title": "英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业",
+      "summary": "美国东部时间 12 月 1 日下午 14 点 50 分（北京时间 12 月 2 日凌晨 3 点 50 分）召开的 NVIDIA GTC 华盛顿特区大会上，英伟达企业及边缘计算部门副总裁兼总经理贾斯廷 · 博伊塔诺（Justin Boitano）发表关于智能体安全与信任的主题演讲。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/035/385.htm",
+      "titleEn": "Nvidia opens OpenShell agent safety harness to the industry for free",
+      "summaryEn": "At GTC Washington, Nvidia's Justin Boitano pitched agent safety and trust, unveiling OpenShell as a free tool for the wider industry."
+    },
+    {
+      "title": "从汽车到医疗器械领域！十余家产业资本押注智元机器人",
+      "summary": "12月1日，智元机器人称近期已经完成新一轮融资，融资规模达数十亿元，公司最新估值已超过600亿元。",
+      "source": "新浪财经",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://finance.sina.com.cn/stock/auto/2026-12-02/doc-inkasyrq9350256.shtml",
+      "titleEn": "Zhiyuan Robotics raises billions, valuation tops 60 billion yuan",
+      "summaryEn": "The Chinese robotics firm said it closed a new round in the tens of billions of yuan, with investors spanning autos to medical devices."
+    },
+    {
+      "title": "苹果CEO约翰·特努斯发文悼念沃伦·巴菲特",
+      "summary": "随着一代投资传奇沃伦·巴菲特的逝世，全球商界与科技界纷纷表达深切哀悼。苹果公司（AAPL.O）首席执行官约翰·特努斯（John Ternus）在社交平台 X 上发文致敬...",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2694338.shtml",
+      "titleEn": "Apple CEO John Ternus pays tribute to Warren Buffett",
+      "summaryEn": "As the investment legend's death was confirmed, Apple's chief executive honored Buffett on X, joining a wave of tributes from business and tech."
+    },
+    {
+      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+      "summary": "在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。",
+      "source": "极客公园",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "http://www.geekpark.net/news/374752",
+      "titleEn": "Silicon Valley's mutual suspicion puts brakes on self-evolving AI",
+      "summaryEn": "Anthropic and OpenAI have reignited the debate over slowing AI model development, with both sides wary of the other's intentions."
+    }
+  ],
+  "comment": "巴菲特离世让科技与资本的旧纽带告一段落，而英伟达给智能体上“安全带”、智元拿产业资本的钱、Anthropic与OpenAI互相踩刹车，说明行业正从拼参数转向拼可控与落地。",
+  "titleEn": "AI News | Gates and Ternus mourn Buffett + Nvidia open-sources OpenShell agent safety + Zhiyuan raises billions at $60B+ valuation",
+  "summaryEn": "Bill Gates and Apple CEO John Ternus paid tribute to Warren Buffett after the investor's death. At GTC Washington, Nvidia unveiled OpenShell, a free safety harness for AI agents. Chinese robotics startup Zhiyuan closed a multi-billion-yuan round at a valuation above 60 billion yuan, backed by over ten industrial investors.",
+  "commentEn": "Buffett's passing closes a chapter on the old alliance between tech and capital, while Nvidia putting a seatbelt on agents, Zhiyuan raising industrial money, and Anthropic and OpenAI braking each other all point to a shift from parameter races to controllability and real deployment."
+},
+{
   "date": "2026-12-01",
   "title": "AI新闻 | Anthropic推迟新模型预训练 + 美债AI行情延续 + 逐际动力发布具身智能",
   "summary": "在几个月前警告AI风险上升后，Anthropic和OpenAI的首席执行官再次呼吁立法者和业界限制人工智能开发；美国国债各期限品种周一涨跌互现，收益率曲线趋平，临近月末，短端和中段表现落后于长端品种。市场风险偏好升温，油价日内下跌，科技股上涨动能增强...；据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。",
