@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-05",
+  "title": "AI新闻 | 比特币跌破4.8万美元 + 英伟达推迟提交季报 + 芯片股集体重挫超8%",
+  "summary": "比特币两年多来首次跌破48，000美元，自华尔街向新一代投资者开放加密货币市场以来，比特币累积的涨幅已大部分回吐；美股三大指数周五收盘全线走低。受OpenAI营收增长停滞且低于内部目标约20%的利空冲击，市场对人工智能商业化回报的担忧再度升温，科技与半导体板块遭遇猛烈抛售...；美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能。",
+  "newsItems": [
+    {
+      "title": "比特币逾两年来首次跌破4.8万美元 因人工智能引发对加密技术担忧",
+      "summary": "比特币两年多来首次跌破48，000美元，自华尔街向新一代投资者开放加密货币市场以来，比特币累积的涨幅已大部分回吐。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5243153.shtml",
+      "titleEn": "Bitcoin Breaks Below $48,000 for First Time in Two Years on AI Concerns",
+      "summaryEn": "Bitcoin fell below $48,000 for the first time in over two years, erasing most of its gains since Wall Street opened crypto markets to a new generation of investors."
+    },
+    {
+      "title": "12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走强",
+      "summary": "美股三大指数周五收盘全线走低。受OpenAI营收增长停滞且低于内部目标约20%的利空冲击，市场对人工智能商业化回报的担忧再度升温，科技与半导体板块遭遇猛烈抛售...",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4904633.shtml",
+      "titleEn": "Dow Drops Nearly 400 Points, Nasdaq Sinks Over 2%, Nvidia Tumbles 7%",
+      "summaryEn": "U.S. stocks closed sharply lower on Friday, with the Dow down nearly 400 points and the Nasdaq falling over 2%. Nvidia dropped more than 7% while Anthropic bucked the trend, as OpenAI's revenue stagnation fueled worries about AI returns."
+    },
+    {
+      "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+      "summary": "美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能…",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/037/313.htm",
+      "titleEn": "Tech Sell-Off: Nvidia, AMD, Broadcom, Intel All Fall Over 8%",
+      "summaryEn": "U.S. tech and semiconductor stocks saw a major sell-off, with Nvidia down 9% on news of a potential 10-Q delay, and AMD, Broadcom, and Intel each falling over 8%. The Philadelphia Semiconductor Index dropped 7.03%."
+    },
+    {
+      "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+      "summary": "英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易…",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/037/312.htm",
+      "titleEn": "Nvidia Falls Over 9% as Company Expects to Delay Quarterly 10-Q Filing",
+      "summaryEn": "Nvidia shares plunged over 9% on December 4, largely attributed to reports that the company may delay filing its quarterly 10-Q report with the SEC. The report covers the third fiscal quarter ended October 25."
+    },
+    {
+      "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+      "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。2026年12月4日，深圳全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探…",
+      "source": "雷锋网",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
+      "titleEn": "IFA Highlights Practical AI, Robotics, and Connected Living; China's Consumer Tech Market Grows",
+      "summaryEn": "Chinese brands showcased AI innovations at IFA 2026, with China's tech and durable consumer goods market reaching $214.3 billion in the first three quarters of 2026. IFA held a media briefing in Shenzhen to discuss China's growing role in global consumer tech innovation."
+    }
+  ],
+  "comment": "OpenAI营收不及预期，英伟达又推迟季报，AI商业化回报的疑虑瞬间引爆抛售；连比特币都被AI抢了风头，资本正从故事转向算账。",
+  "titleEn": "AI News | Bitcoin Falls Below $48K + Nvidia Delays 10-Q Filing + Chip Stocks Plunge Over 8%",
+  "summaryEn": "Bitcoin dropped below $48,000 for the first time in over two years amid AI-driven concerns. Nvidia's expected delay in filing its quarterly 10-Q sparked a broad sell-off, with chip stocks like AMD, Broadcom, and Intel falling over 8%. Meanwhile, OpenAI's revenue growth stagnation added to worries about AI commercialization returns.",
+  "commentEn": "OpenAI's revenue miss and Nvidia's delayed 10-Q have suddenly ignited doubts over AI's commercial returns, triggering a sell-off; even Bitcoin is losing ground to AI as capital shifts from storytelling to accountability."
+},
+{
   "date": "2026-12-04",
   "title": "AI新闻 | 黄仁勋称英伟达不指定继承人 + Anthropic将纳入纳斯达克100指数 + Meta称与苹果关系逐步缓和",
   "summary": "据彭博社今天（4 日）凌晨报道，Meta CTO 安德鲁 · 博斯沃思认为，Meta 与苹果之间长期紧张的关系正逐步缓和；乐动机器人（01236）发布公告，于2026年12月3日斥资594.6万港元回购23.37万股；美联社今天（12 月 4 日）发布博文，报道称在美国参议院听证会上，英伟达首席执行官黄仁勋表示，公司董事会非常重视继任计划，但不会指定明确的“继承人”。",
