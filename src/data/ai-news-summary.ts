@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-04",
+  "title": "AI新闻 | 黄仁勋称英伟达不指定继承人 + Anthropic将纳入纳斯达克100指数 + Meta称与苹果关系逐步缓和",
+  "summary": "据彭博社今天（4 日）凌晨报道，Meta CTO 安德鲁 · 博斯沃思认为，Meta 与苹果之间长期紧张的关系正逐步缓和；乐动机器人（01236）发布公告，于2026年12月3日斥资594.6万港元回购23.37万股；美联社今天（12 月 4 日）发布博文，报道称在美国参议院听证会上，英伟达首席执行官黄仁勋表示，公司董事会非常重视继任计划，但不会指定明确的“继承人”。",
+  "newsItems": [
+    {
+      "title": "Meta 称与苹果关系逐渐缓和：对方 AI 布局遇挫为双方合作创造机会",
+      "summary": "据彭博社今天（4 日）凌晨报道，Meta CTO 安德鲁 · 博斯沃思认为，Meta 与苹果之间长期紧张的关系正逐步缓和。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/036/719.htm",
+      "titleEn": "Meta CTO Sees Thaw in Apple Ties as Apple's AI Efforts Stall",
+      "summaryEn": "Bloomberg reports that Meta CTO Andrew Bosworth believes the long-strained relationship between Meta and Apple is gradually easing, with Apple's struggles in AI creating openings for the two to work together."
+    },
+    {
+      "title": "乐动机器人于12月3日斥资594.6万港元回购23.37万股",
+      "summary": "乐动机器人（01236）发布公告，于2026年12月3日斥资594.6万港元回购23.37万股。",
+      "source": "新浪财经",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-04/doc-inkaxnvm1898291.shtml",
+      "titleEn": "Lead Robot Repurchases 233,700 Shares for HK$5.95 Million",
+      "summaryEn": "Lead Robot (01236) bought back 233,700 of its own shares on December 3, 2026, spending HK$5.946 million in the process."
+    },
+    {
+      "title": "黄仁勋称董事会非常重视继任计划，英伟达不指定“太子”继承人",
+      "summary": "美联社今天（12 月 4 日）发布博文，报道称在美国参议院听证会上，英伟达首席执行官黄仁勋表示，公司董事会非常重视继任计划，但不会指定明确的“继承人”。",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/036/718.htm",
+      "titleEn": "Jensen Huang: Nvidia Board Weighs Succession but Names No Heir",
+      "summaryEn": "At a US Senate hearing, Nvidia CEO Jensen Huang said the board takes succession planning very seriously, yet the company will not anoint a clear-cut successor."
+    },
+    {
+      "title": "Anthropic将纳入纳斯达克100指数",
+      "summary": "纳斯达克宣布，ANTHROPIC， PBC将于2026年12月21日起纳入纳斯达克100指数。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvm1895763.shtml",
+      "titleEn": "Anthropic to Join the Nasdaq-100 Index",
+      "summaryEn": "Nasdaq announced that Anthropic, PBC will be added to the Nasdaq-100 index starting December 21, 2026."
+    },
+    {
+      "title": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
+      "summary": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能和伪人工智能界面演示生成示例。",
+      "source": "开源中国",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.oschina.net/news/504038",
+      "titleEn": "Lightboat Code Generator Ships Third Temel Preview with AI and Pseudo-AI Demos",
+      "summaryEn": "The general-purpose code generator Lightboat has released its third Temel preview, demonstrating generation examples through both AI and pseudo-AI interfaces."
+    }
+  ],
+  "comment": "三家头部公司同时处理“接班”与“结盟”：英伟达淡化个人依赖，Anthropic借指数获得公开市场资金，Meta趁苹果AI受挫修补关系，AI竞争正从拼模型转向拼资本与生态位置。",
+  "titleEn": "AI News | Nvidia Rules Out a Crown Prince + Anthropic Joins Nasdaq-100 + Meta and Apple Warm Up",
+  "summaryEn": "Jensen Huang told a Senate hearing that Nvidia's board takes succession seriously but will not name a designated heir. Anthropic will enter the Nasdaq-100 on December 21, giving the AI lab a major public-market foothold. Meanwhile Meta's CTO says tensions with Apple are easing, with Apple's AI setbacks opening room for cooperation.",
+  "commentEn": "Three giants are reworking succession and alliances at once: Nvidia plays down reliance on any single leader, Anthropic gains public-market capital via an index seat, and Meta patches ties with Apple as the latter's AI push stumbles. The fight is shifting from models to capital and ecosystem position."
+},
+{
   "date": "2026-12-03",
   "title": "AI新闻 | 参议员追问英伟达新加坡营收 + 谷歌Gemini 4压低实时延迟 + PICO发布分体式MR设备",
   "summary": "美国资深民主党参议员正要求英伟达说明该公司为何调整来自新加坡实体的营收披露方式。这显示国会针对这家AI芯片巨头的调查进一步扩大；美股三大指数收盘涨跌不一。随着市场资金从人工智能及科技板块轮动至防御型和传统价值板块，道琼斯工业平均指数逆势收高，录得连续第七个交易日上涨...；12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。",
