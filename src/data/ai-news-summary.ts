@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-06",
+  "title": "AI新闻 | 特斯拉洽英特尔代工AI芯片 + OpenAI与Anthropic提前抗量子加密 + 新泽西居民起诉微软数据中心噪音",
+  "summary": "特斯拉已与英特尔就由英特尔代工其AI芯片事宜进行磋商，此举是为Terafab无法满足马斯克的激进时间表而准备的应急方案；Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点；据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。",
+  "newsItems": [
+    {
+      "title": "特斯拉与英特尔磋商AI芯片代工，作为Terafab项目应急方案",
+      "summary": "特斯拉已与英特尔就由英特尔代工其AI芯片事宜进行磋商，此举是为Terafab无法满足马斯克的激进时间表而准备的应急方案。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccuuv7830384.shtml",
+      "titleEn": "Tesla in talks with Intel on AI chip foundry as Terafab fallback",
+      "summaryEn": "Tesla has held talks with Intel about producing its AI chips, a contingency plan in case Terafab cannot meet Musk's aggressive schedule."
+    },
+    {
+      "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+      "summary": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml",
+      "titleEn": "OpenAI and Anthropic move post-quantum crypto migration up to H1 2027",
+      "summaryEn": "In a joint statement, the two companies said each had found weaknesses in some of the encryption protecting the internet, prompting an earlier shift to post-quantum cryptography."
+    },
+    {
+      "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+      "summary": "据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/037/556.htm",
+      "titleEn": "New Jersey families sue Microsoft over noisy AI data center",
+      "summaryEn": "Residents say 62 gas generators at an AI data center roar day and night like jet engines, keeping children awake, shaking houses and harming health."
+    },
+    {
+      "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+      "summary": "作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？",
+      "source": "极客公园",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "http://www.geekpark.net/news/374938",
+      "titleEn": "Liu Jingkang and Tim on imaging, recording and creation in the AI era",
+      "summaryEn": "As AI can generate convincing video in minutes, the conversation asks what problems cameras still need to solve."
+    },
+    {
+      "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
+      "summary": "在韩国首尔 COEX 举办的第 63 届“贸易日”纪念仪式上，韩国政府向推动年度出口额首次突破 1 万亿美元（现汇率约合 6.68 万亿元人民币）的贸易有功人士授勋，三星电子副社长金在俊（Kim Jae-joon）与 SK 海力士副社长姜镇洙（Kang Jin-soo）双双获颁韩国产业界最高荣誉 —— 金塔产业勋章。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/037/548.htm",
+      "titleEn": "South Korea's annual exports top $1 trillion for the first time",
+      "summaryEn": "At the 63rd Trade Day ceremony in Seoul, Samsung's Kim Jae-joon and SK Hynix's Kang Jin-soo received the Gold Tower Order of Industrial Service Merit for driving the export milestone."
+    }
+  ],
+  "comment": "AI 的竞争已从算力延伸到芯片产能、密码安全和社区关系：马斯克为赶工期找备胎，模型公司提前防量子破解，数据中心噪音则让微软坐上被告席。规模越大，外部成本越难藏。",
+  "titleEn": "AI News | Tesla eyes Intel for AI chip foundry + OpenAI, Anthropic pull quantum-safe crypto to 2027 + New Jersey residents sue Microsoft over data-center noise",
+  "summaryEn": "Tesla has approached Intel about manufacturing its AI chips as a fallback should its Terafab project miss Musk's aggressive timeline. OpenAI and Anthropic say they have found weaknesses in some internet encryption and will move to post-quantum cryptography by the first half of 2027. In New Jersey, families are suing Microsoft and two other companies over noise from an AI data center that they say keeps children awake and shakes their homes.",
+  "commentEn": "The AI race is spilling beyond compute into chip capacity, cryptography and neighborhood relations: Musk shops for a backup foundry, model labs move early on quantum-proof encryption, and data-center noise lands Microsoft in court. The bigger the buildout, the harder the external costs are to hide."
+},
+{
   "date": "2026-12-05",
   "title": "AI新闻 | 比特币跌破4.8万美元 + 英伟达推迟提交季报 + 芯片股集体重挫超8%",
   "summary": "比特币两年多来首次跌破48，000美元，自华尔街向新一代投资者开放加密货币市场以来，比特币累积的涨幅已大部分回吐；美股三大指数周五收盘全线走低。受OpenAI营收增长停滞且低于内部目标约20%的利空冲击，市场对人工智能商业化回报的担忧再度升温，科技与半导体板块遭遇猛烈抛售...；美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能。",
