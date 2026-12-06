@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-07",
+  "title": "AI新闻 | 苹果拟为AI助手建应用商店 + 韩国为大学生买单生成式AI + 亚马逊云20年后为Agent重构云",
+  "summary": "彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论；特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安全性，导致这种最早的加密货币跌至近三年低点；Anthropic和英伟达正处在同一轮繁荣浪潮之中。但技术的快速突破可能会领先于盈利兑现，让投资组合的风险敞口比投资者意识到的更高。",
+  "newsItems": [
+    {
+      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+      "summary": "彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/037/793.htm",
+      "titleEn": "Gurman: Apple Internally Debates an App Store for Its AI Assistant",
+      "summaryEn": "Bloomberg's Mark Gurman reports in Power On that Apple is holding internal talks about creating an app store dedicated to its AI assistant, signaling a possible new distribution and revenue layer around the assistant."
+    },
+    {
+      "title": "比特币止住四连跌 Anthropic和OpenAI表示将加快系统迁移",
+      "summary": "特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安全性，导致这种最早的加密货币跌至近三年低点。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhwc7456999.shtml",
+      "titleEn": "Bitcoin Halts Four-Day Slide as Anthropic and OpenAI Pledge Faster Migration",
+      "summaryEn": "Bitcoin snapped a four-session losing streak that had erased nearly 30%, after fears that AI and quantum computing could undermine digital asset security pushed the cryptocurrency to a near three-year low. Anthropic and OpenAI said they would speed up system migration."
+    },
+    {
+      "title": "观点：Anthropic IPO对AI交易真正意味着什么",
+      "summary": "Anthropic和英伟达正处在同一轮繁荣浪潮之中。但技术的快速突破可能会领先于盈利兑现，让投资组合的风险敞口比投资者意识到的更高。",
+      "source": "新浪财经",
+      "category": "AI投融资",
+      "categoryEn": "AI Investment & Financing",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhvk7080446.shtml",
+      "titleEn": "What an Anthropic IPO Really Signals for AI Trades",
+      "summaryEn": "Anthropic and Nvidia are riding the same boom, but breakthroughs may outrun profits, leaving portfolios more exposed than investors realize."
+    },
+    {
+      "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
+      "summary": "据韩联社报道，韩国教育部今日表示，将从明年 3 月起推进“大学生 AI 共同订阅支持项目”，让大学生无需承担个人费用即可在学业和研究中使用生成式人工智能。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/037/778.htm",
+      "titleEn": "Korea to Give Students Free Access to Paid Generative AI",
+      "summaryEn": "Korea's education ministry will launch a shared AI subscription program from March, letting university students use paid generative AI for study and research at no personal cost."
+    },
+    {
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "summary": "作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。 在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出来，变成任何开发者都可以通过 API 调用的基础设施。开发者…",
+      "source": "极客公园",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "http://www.geekpark.net/news/374937",
+      "titleEn": "Twenty Years On, AWS Redesigns the Cloud for Agents",
+      "summaryEn": "AWS is rebuilding its cloud stack around agents, two decades after S3 and EC2 turned storage and compute into API-callable infrastructure and launched the cloud era."
+    }
+  ],
+  "comment": "苹果想收AI入口的过路费，韩国用财政把AI订阅变成公共品，亚马逊则重写云的底层假设——三件事都在争夺同一个位置：谁掌握用户与Agent之间的收费闸口。",
+  "titleEn": "AI News | Apple Weighs an App Store for Its AI Assistant + Korea Funds GenAI for Students + AWS Rebuilds Cloud for Agents",
+  "summaryEn": "Apple is reportedly discussing an app marketplace built around its AI assistant, a move that would let it monetize the assistant layer directly. Korea will cover generative AI subscriptions for university students starting next March. Meanwhile, AWS is rearchitecting its cloud around agents, two decades after inventing the on-demand cloud model.",
+  "commentEn": "Apple wants a toll booth at the AI entrance, Korea is turning AI subscriptions into a publicly funded utility, and AWS is rewriting the assumptions underneath the cloud. All three are fighting for the same spot: who owns the payment gate between users and agents."
+},
+{
   "date": "2026-12-06",
   "title": "AI新闻 | 特斯拉洽英特尔代工AI芯片 + OpenAI与Anthropic提前抗量子加密 + 新泽西居民起诉微软数据中心噪音",
   "summary": "特斯拉已与英特尔就由英特尔代工其AI芯片事宜进行磋商，此举是为Terafab无法满足马斯克的激进时间表而准备的应急方案；Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点；据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。",
