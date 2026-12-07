@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-08",
+  "title": "AI新闻 | 特斯拉SpaceX合并谈崩跌10% + MiniMax开源2.7T参数M4模型 + MFlashKV降KV缓存成本99%",
+  "summary": "周一美股成交额第1名英伟达跌5.72%，成交426.49亿。 一名英伟达投资者起诉该公司董事会，称他们在有消息披露黄仁勋事件后仍恢复其首席执行官职务，违反了董事职责；全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普警告：若民主党造成政府停摆，将撤出多地区驻军并暂停对外援助 2、万斯为推动黄仁勋复职辩护...；作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款内部代号 M78的模型测试名额。",
+  "newsItems": [
+    {
+      "title": "12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩",
+      "summary": "周一美股成交额第1名英伟达跌5.72%，成交426.49亿。 一名英伟达投资者起诉该公司董事会，称他们在有消息披露黄仁勋事件后仍恢复其首席执行官职务，违反了董事职责。",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3003950.shtml",
+      "titleEn": "Tesla Plunges 10% as SpaceX Merger Talks Collapse; Nvidia Falls 5.7%",
+      "summaryEn": "Tesla was the most actively traded US stock's biggest loser, dropping 10% after merger negotiations with SpaceX fell through. Nvidia slid 5.72% on $42.6 billion in turnover as an investor sued its board for restoring Jensen Huang as CEO despite earlier disclosures."
+    },
+    {
+      "title": "12月8日外盘头条：特朗普威胁政府停摆将撤军 英伟达股东起诉董事会 万斯为黄仁勋辩护 SpaceX数据中心遭调查",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普警告：若民主党造成政府停摆，将撤出多地区驻军并暂停对外援助 2、万斯为推动黄仁勋复职辩护...",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxy6215366.shtml",
+      "titleEn": "Trump Threatens Troop Withdrawals Over Shutdown; Vance Backs Huang",
+      "summaryEn": "Trump warned he would pull troops from several regions and suspend foreign aid if Democrats force a government shutdown. JD Vance defended the decision to reinstate Jensen Huang, while SpaceX's data center operations drew scrutiny."
+    },
+    {
+      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+      "summary": "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款内部代号 M78的模型测试名额。",
+      "source": "极客公园",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "http://www.geekpark.net/news/375030",
+      "titleEn": "MiniMax M4: 2.7T Parameters, Open Source, No HBM Dependence",
+      "summaryEn": "MiniMax let reporters test an internal model codenamed M78, which emerged as M4: a 2.7 trillion parameter open-source model that sets a new record without relying on high-performance HBM memory."
+    },
+    {
+      "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
+      "summary": "MiniMax 正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/038/307.htm",
+      "titleEn": "MiniMax Open-Sources MFlashKV, Cutting KV Cache Cost ~99% on Domestic SSDs",
+      "summaryEn": "MFlashKV lets accelerators asynchronously read and write KV blocks directly to remote NVMe SSDs, slashing KV cache costs by about 99%. It is already adapted to Huawei's Ascend 950DT."
+    },
+    {
+      "title": "漫威影业总裁凯文・费奇：《复仇者联盟 5》未使用 AI，对 AI 生成剧本与表演没兴趣",
+      "summary": "据韩国 YTN 电视台今日报道，漫威影业总裁凯文・费奇表示，《复仇者联盟 5：毁灭之日》未使用 AI，漫威电影迄今也未用 AI 制作。",
+      "source": "IT之家",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.ithome.com/1/038/303.htm",
+      "titleEn": "Kevin Feige: Avengers 5 Uses No AI, No Interest in AI Scripts or Acting",
+      "summaryEn": "Marvel Studios president Kevin Feige said Avengers: Doomsday used no AI, and that Marvel has never made a film with AI. He expressed no interest in AI-generated scripts or performances."
+    }
+  ],
+  "comment": "英伟达因黄仁勋风波遭股东起诉，资本开始追问治理；国内MiniMax用2.7T开源模型加国产SSD绕开HBM封锁，算力自主正从口号变成工程路径。",
+  "titleEn": "AI News | Tesla Tumbles 10% as SpaceX Merger Collapses + MiniMax Open-Sources 2.7T M4 + MFlashKV Cuts KV Cache Cost 99%",
+  "summaryEn": "Tesla shares fell 10% after merger talks with SpaceX broke down, while Nvidia slipped 5.7% as investors sued its board over Jensen Huang's reinstatement. MiniMax released its 2.7T-parameter M4 open model and open-sourced MFlashKV, which uses domestic SSDs to cut KV cache costs by roughly 99% and runs on Huawei's Ascend 950DT. Marvel's Kevin Feige said Avengers 5 used no AI at all.",
+  "commentEn": "Nvidia's board is now in court over how it handled Jensen Huang, a sign that governance is becoming the next battleground for AI capital. Meanwhile MiniMax pairs a 2.7T open model with domestic SSDs to sidestep the HBM bottleneck, turning compute self-reliance from slogan into engineering."
+},
+{
   "date": "2026-12-07",
   "title": "AI新闻 | 苹果拟为AI助手建应用商店 + 韩国为大学生买单生成式AI + 亚马逊云20年后为Agent重构云",
   "summary": "彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论；特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安全性，导致这种最早的加密货币跌至近三年低点；Anthropic和英伟达正处在同一轮繁荣浪潮之中。但技术的快速突破可能会领先于盈利兑现，让投资组合的风险敞口比投资者意识到的更高。",
