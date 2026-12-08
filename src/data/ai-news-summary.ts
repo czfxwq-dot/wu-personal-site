@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-09",
+  "title": "AI新闻 | 苹果明年推机械臂HomeView + Anthropic禁Claude破解加密 + 亚马逊数据中心缺400吨变压器",
+  "summary": "苹果公司正力推于明年推出新款HomeView设备的机器人版本，希望借此展示在人工智能硬件领域的进展；Anthropic PBC宣布推出新的网络安全防护措施，禁止旗下AI模型被用于破解加密技术；据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成，引发大量用户不满，部分用户甚至威胁停止使用 Suno。",
+  "newsItems": [
+    {
+      "title": "苹果据悉力争明年推出机械臂版HomeView 展示AI硬件进展",
+      "summary": "苹果公司正力推于明年推出新款HomeView设备的机器人版本，希望借此展示在人工智能硬件领域的进展。",
+      "source": "新浪财经",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6449736.shtml",
+      "titleEn": "Apple Targets Next-Year Launch of Robotic HomeView to Showcase AI Hardware",
+      "summaryEn": "Apple is pressing to release a robot-equipped version of its HomeView device next year, aiming to demonstrate tangible progress in AI hardware."
+    },
+    {
+      "title": "Anthropic加强AI安全防护 禁止利用Claude破解加密技术",
+      "summary": "Anthropic PBC宣布推出新的网络安全防护措施，禁止旗下AI模型被用于破解加密技术。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6425595.shtml",
+      "titleEn": "Anthropic Bars Claude From Cracking Encryption Under New Safety Rules",
+      "summaryEn": "Anthropic PBC introduced new cybersecurity protections that prohibit its AI models from being used to break encryption."
+    },
+    {
+      "title": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满",
+      "summary": "据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成，引发大量用户不满，部分用户甚至威胁停止使用 Suno。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/038/945.htm",
+      "titleEn": "Suno Backs YouTube's Curbs on AI Music in Premium Revenue Sharing, Users Revolt",
+      "summaryEn": "AI music platform Suno publicly endorsed YouTube's move to exclude AI-generated music from Premium subscription revenue sharing, drawing backlash from users, some of whom threatened to quit the service."
+    },
+    {
+      "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
+      "summary": "北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/038/944.htm",
+      "titleEn": "Amazon Data Center Held Up by 400-Ton Transformer and 128-Week Lead Times",
+      "summaryEn": "Amazon's data center in Hobart, Indiana needs five transformers for its supporting substation, but average US delivery times of roughly 128 weeks are delaying construction."
+    },
+    {
+      "title": "AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开",
+      "summary": "Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。",
+      "source": "开源中国",
+      "category": "开源",
+      "categoryEn": "Open Source",
+      "url": "https://www.oschina.net/news/504146",
+      "titleEn": "Ascend Open Source Software Conference Set for Beijing on December 12",
+      "summaryEn": "The 2026 Ascend Open Source Software Conference will convene in Beijing on December 12, focused on open-source software as the engine of AI innovation in the agentic AI era."
+    }
+  ],
+  "comment": "三条新闻指向同一件事：AI落地卡在物理世界和规则边界上——苹果押注硬件入口，Anthropic自设护栏，而亚马逊连变压器都等128周，算力扩张正被供应链拖住。",
+  "titleEn": "AI News | Apple's Robotic HomeView Due Next Year + Anthropic Blocks Claude Encryption Cracking + Amazon Data Center Stalled by 400-Ton Transformer",
+  "summaryEn": "Apple is pushing to ship a robotic version of its HomeView device next year as a showcase for its AI hardware ambitions. Anthropic has rolled out new cybersecurity safeguards barring its Claude models from being used to break encryption. Meanwhile, Amazon's Indiana data center project is stuck waiting on five transformers, with average US lead times around 128 weeks.",
+  "commentEn": "All three stories point the same way: AI's real bottleneck has moved to the physical world and to rule-setting. Apple bets on a hardware entry point, Anthropic builds its own guardrails, and Amazon waits 128 weeks for a transformer — compute expansion is now hostage to supply chains."
+},
+{
   "date": "2026-12-08",
   "title": "AI新闻 | 特斯拉SpaceX合并谈崩跌10% + MiniMax开源2.7T参数M4模型 + MFlashKV降KV缓存成本99%",
   "summary": "周一美股成交额第1名英伟达跌5.72%，成交426.49亿。 一名英伟达投资者起诉该公司董事会，称他们在有消息披露黄仁勋事件后仍恢复其首席执行官职务，违反了董事职责；全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普警告：若民主党造成政府停摆，将撤出多地区驻军并暂停对外援助 2、万斯为推动黄仁勋复职辩护...；作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款内部代号 M78的模型测试名额。",
