@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-10",
+  "title": "AI新闻 | OpenAI助马自达降风阻9.3% + 澳总理吁全球应对AI网攻 + 开源模型破解65年数学难题",
+  "summary": "美股周三个别发展，联储局一如预期加息四分一厘，委员们普遍预期明年需要进一步加息，大市先跌后回稳，三大指数收市升跌不一；OpenAI 表示，其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，使其风阻预计降低了 9.3%；据路透社报道，当地时间 10 日，澳大利亚多家知名企业接连遭到网络攻击后，该国总理安东尼 · 阿尔巴尼斯向国际社会发出呼吁，共同应对 AI 助长的网络威胁。",
+  "newsItems": [
+    {
+      "title": "快讯：恒指低开0.42% 恒科指跌0.19% 科网股普跌 黄金股、芯片股活跃",
+      "summary": "美股周三个别发展，联储局一如预期加息四分一厘，委员们普遍预期明年需要进一步加息，大市先跌后回稳，三大指数收市升跌不一。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-10/doc-inkcqznu6551918.shtml",
+      "titleEn": "Hong Kong Stocks Open Lower; Tech Shares Fall, Gold and Chip Stocks Active",
+      "summaryEn": "Hong Kong's Hang Seng Index opened down 0.42% and the tech index fell 0.19%, with internet stocks broadly lower while gold and chip shares outperformed."
+    },
+    {
+      "title": "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低 9.3%",
+      "summary": "OpenAI 表示，其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，使其风阻预计降低了 9.3%。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/039/603.htm",
+      "titleEn": "OpenAI and Mazda Use Multi-Agent Simulation to Cut CX-5 Drag by 9.3%",
+      "summaryEn": "OpenAI said its AI agent team reshaped a 2017 Mazda CX-5 in computer simulation, achieving a projected 9.3% reduction in aerodynamic drag."
+    },
+    {
+      "title": "接连遭遇网络攻击，澳大利亚总理呼吁全球共同应对“AI 威胁”",
+      "summary": "据路透社报道，当地时间 10 日，澳大利亚多家知名企业接连遭到网络攻击后，该国总理安东尼 · 阿尔巴尼斯向国际社会发出呼吁，共同应对 AI 助长的网络威胁。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/039/602.htm",
+      "titleEn": "Australia PM Calls for Global Response to AI Cyber Threats After Attacks",
+      "summaryEn": "After a series of cyberattacks on major Australian companies, Prime Minister Anthony Albanese urged the international community to jointly tackle AI-enabled cyber threats."
+    },
+    {
+      "title": "澳大利亚总理呼吁全球共同应对AI驱动的网络攻击",
+      "summary": "澳大利亚总理安东尼·阿尔巴尼斯周四呼吁全球共同应对由人工智能（AI）驱动的网络攻击，此前澳大利亚一些知名企业遭遇了一连串黑客攻击。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqznu6489279.shtml",
+      "titleEn": "Australia PM Urges Global Action Against AI-Powered Cyberattacks",
+      "summaryEn": "Australian Prime Minister Anthony Albanese called for a global response to AI-driven cyberattacks following a string of hacker incidents targeting well-known firms."
+    },
+    {
+      "title": "开源模型解决了 65 年的经典数学问题",
+      "summary": "1961 年，Hammer 问了一个看起来很简单的问题：需要多少张 X 射线，才能唯一确定一个凸体？",
+      "source": "开源中国",
+      "category": "开源",
+      "categoryEn": "Open Source",
+      "url": "https://www.oschina.net/news/504168/tencent-research-hymath",
+      "titleEn": "Open-Source Model Solves 65-Year-Old Classic Math Problem",
+      "summaryEn": "An open-source AI model solved a classic math problem posed by Hammer in 1961: how many X-ray images are needed to uniquely determine a convex body."
+    }
+  ],
+  "comment": "AI正从优化物理设计、破解基础科学到助长网络攻击，能力外溢速度远超治理协同，中小企业需警惕安全短板。",
+  "titleEn": "AI News | OpenAI Cuts Mazda Drag by 9.3% + Australia PM Urges Global AI Cyber Defense + Open Model Solves 65-Year Math Problem",
+  "summaryEn": "OpenAI's multi-agent simulation reduced a Mazda CX-5's drag by 9.3%. Australia's PM called for global action against AI-driven cyberattacks after corporate breaches. An open-source model solved a 65-year-old math problem on X-ray reconstruction.",
+  "commentEn": "AI is spilling over from optimizing physical design and cracking basic science to fueling cyberattacks, outpacing governance coordination; SMEs must guard against security gaps."
+},
+{
   "date": "2026-12-09",
   "title": "AI新闻 | 苹果明年推机械臂HomeView + Anthropic禁Claude破解加密 + 亚马逊数据中心缺400吨变压器",
   "summary": "苹果公司正力推于明年推出新款HomeView设备的机器人版本，希望借此展示在人工智能硬件领域的进展；Anthropic PBC宣布推出新的网络安全防护措施，禁止旗下AI模型被用于破解加密技术；据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成，引发大量用户不满，部分用户甚至威胁停止使用 Suno。",
