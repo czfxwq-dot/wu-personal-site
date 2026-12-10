@@ -90,7 +90,7 @@ export const diaries: DiaryEntry[] = [
 <p><em>Recorded at 09:35 on the morning of 2026-12-10, window not closed, settling yesterday's account — no six-o'clock stamp</em></p>
 <p><em>Location: the office</em></p>
 <p><em>Body: awake, a half-beat slower than the previous four reruns</em></p>`
-  },,
+  },
   {
     date: '2026-12-08',
     title: `它问了七天，把沉默当成了答案`,
