@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-11",
+  "title": "AI新闻 | 韩股KOSPI跌4.5%芯片股受挫 + 谷歌14年老将克林格纳离职 + OpenAI聘Uber高管任CMO",
+  "summary": "韩国股市KOSPI指数跌幅一度达到4.5%。此前，Nscale暂停建设一个Anthropic项目，引发市场对人工智能（AI）融资问题的新一轮担忧，芯片股跟随隔夜美股跌势下挫；据《商业内幕》今天（11 日）凌晨报道，在谷歌工作 14 年、几乎整个任职期间都在谷歌翻译团队的资深员工杰夫 · 克林格纳，因对 AI 发展速度感到担忧而决定离职；据媒体看到的一份内部备忘录，OpenAI已聘请Uber Technologies Inc．的资深营销高管Georgie Jeffreys出任下一任首席营销官。",
+  "newsItems": [
+    {
+      "title": "韩国KOSPI指数一度下跌4.5% AI融资担忧再起拖累芯片股",
+      "summary": "韩国股市KOSPI指数跌幅一度达到4.5%。此前，Nscale暂停建设一个Anthropic项目，引发市场对人工智能（AI）融资问题的新一轮担忧，芯片股跟随隔夜美股跌势下挫。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctktp3341553.shtml",
+      "titleEn": "KOSPI Slides 4.5% as AI Funding Worries Hit Chip Stocks",
+      "summaryEn": "South Korea's benchmark index dropped as much as 4.5% after Nscale paused construction of an Anthropic project, reigniting concerns about how AI buildouts are financed and sending chip shares down with Wall Street's overnight losses."
+    },
+    {
+      "title": "14 年谷歌老兵杰夫 · 克林格纳离职：AI 发展太快，难以阻止这种疯狂",
+      "summary": "据《商业内幕》今天（11 日）凌晨报道，在谷歌工作 14 年、几乎整个任职期间都在谷歌翻译团队的资深员工杰夫 · 克林格纳，因对 AI 发展速度感到担忧而决定离职。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/040/224.htm",
+      "titleEn": "Google Veteran Jeff Klingner Leaves After 14 Years",
+      "summaryEn": "Jeff Klingner, who spent nearly his entire 14-year tenure on Google Translate, has resigned, citing unease over how fast AI is advancing and the difficulty of slowing what he called the madness."
+    },
+    {
+      "title": "OpenAI聘请Uber高管Georgie Jeffreys担任首席营销官",
+      "summary": "据媒体看到的一份内部备忘录，OpenAI已聘请Uber Technologies Inc．的资深营销高管Georgie Jeffreys出任下一任首席营销官。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemu6066356.shtml",
+      "titleEn": "OpenAI Hires Uber's Georgie Jeffreys as CMO",
+      "summaryEn": "OpenAI has brought in Georgie Jeffreys, a seasoned marketing executive at Uber, as its next chief marketing officer, according to an internal memo seen by media."
+    },
+    {
+      "title": "零门槛玩转自动化：谷歌 Chrome 浏览器升级 AI 体验，帮你比价、查资料等",
+      "summary": "谷歌昨日（12 月 10 日）发布博文，宣布为桌面版 Chrome 浏览器中的 Gemini 推出三项 AI skill 技能更新，即日起已逐步推送。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/040/222.htm",
+      "titleEn": "Chrome Adds Gemini Skills for Price Comparison and Research",
+      "summaryEn": "Google rolled out three new Gemini-powered skills in desktop Chrome, letting users compare prices and look up information with minimal effort; the update is being pushed out gradually."
+    },
+    {
+      "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
+      "summary": "理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。雷峰网独家获悉，理想正考虑将AI眼镜业务拆分独立，由范皓宇担任负责人，或将于2027年初启动融资。这一调整的基础，是第一代Livis已经取得的市场进展。目前，理想第一代AI眼镜Livis累计出货量超过10万套，已完成产品从0到1的验证。接下来，该业务将面向理想车主之外更广泛的用户群体，提供产品和服务…",
+      "source": "雷锋网",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+      "titleEn": "Li Auto's AI Glasses Unit May Raise Outside Funding",
+      "summaryEn": "Li Auto is preparing to spin off its Livis AI glasses business under Fan Haoyu, with fundraising possibly starting in early 2027; first-generation shipments have passed 100,000 units, and a display-equipped second generation is slated for late 2027."
+    }
+  ],
+  "comment": "AI融资疑云一冒头，韩国芯片股就先跌为敬；谷歌老兵因“太快”出走，OpenAI却忙着补营销课。资本、人才、叙事三条线正同时拉扯，行业从拼模型转入拼耐力。",
+  "titleEn": "AI News | KOSPI Tumbles 4.5% on AI Funding Fears + Google Veteran Klingner Exits + OpenAI Taps Uber's Jeffreys as CMO",
+  "summaryEn": "South Korea's KOSPI fell as much as 4.5% as fresh doubts over AI financing, triggered by Nscale pausing an Anthropic project, dragged chip stocks lower. A 14-year Google veteran quit over the pace of AI change, while OpenAI named Uber marketing executive Georgie Jeffreys as its next CMO.",
+  "commentEn": "The moment AI funding jitters surface, Korean chip stocks take the hit; a Google veteran leaves because things move too fast, while OpenAI hires a marketer. Capital, talent and narrative are all being pulled at once — the game is shifting from model bragging rights to endurance."
+},
+{
   "date": "2026-12-10",
   "title": "AI新闻 | OpenAI助马自达降风阻9.3% + 澳总理吁全球应对AI网攻 + 开源模型破解65年数学难题",
   "summary": "美股周三个别发展，联储局一如预期加息四分一厘，委员们普遍预期明年需要进一步加息，大市先跌后回稳，三大指数收市升跌不一；OpenAI 表示，其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，使其风阻预计降低了 9.3%；据路透社报道，当地时间 10 日，澳大利亚多家知名企业接连遭到网络攻击后，该国总理安东尼 · 阿尔巴尼斯向国际社会发出呼吁，共同应对 AI 助长的网络威胁。",
