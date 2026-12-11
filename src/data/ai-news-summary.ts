@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-12",
+  "title": "AI新闻 | 美联储5月21日议金融稳定风险 + OpenAI推Astra新版本反响不一 + 小米眼镜Pro发布补初代短板",
+  "summary": "美联储理事丽莎·库克宣布，美联储将于5月21日举行一场会议，旨在探讨金融稳定相关问题。 此次会议将重点关注家庭参与金融市场的结构性变化及风险偏好上升...；OpenAI推出其最先进的Astra人工智能模型的新版本。就在几周前，该公司刚发布上一版本的更新，但市场反响不一。 OpenAI首席执行官萨姆·奥尔特曼周五在向记者介绍时表示...；去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米 AI 。",
+  "newsItems": [
+    {
+      "title": "美联储理事库克称5月将举行金融稳定会议 聚焦AI及其他潜在风险",
+      "summary": "美联储理事丽莎·库克宣布，美联储将于5月21日举行一场会议，旨在探讨金融稳定相关问题。 此次会议将重点关注家庭参与金融市场的结构性变化及风险偏好上升...",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3069559.shtml",
+      "titleEn": "Fed's Cook Announces May 21 Financial-Stability Conference on AI Risks",
+      "summaryEn": "Fed Governor Lisa Cook said the central bank will hold a May 21 meeting on financial stability, focusing on structural shifts in household market participation and rising risk appetite, alongside AI-related risks."
+    },
+    {
+      "title": "OpenAI发布新版Astra AI模型 前代产品使用体验受质疑",
+      "summary": "OpenAI推出其最先进的Astra人工智能模型的新版本。就在几周前，该公司刚发布上一版本的更新，但市场反响不一。 OpenAI首席执行官萨姆·奥尔特曼周五在向记者介绍时表示...",
+      "source": "新浪财经",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3068142.shtml",
+      "titleEn": "OpenAI Ships New Astra Model After Lukewarm Reception to Predecessor",
+      "summaryEn": "OpenAI released an upgraded Astra model weeks after its previous update drew mixed feedback. CEO Sam Altman briefed reporters on the launch on Friday."
+    },
+    {
+      "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
+      "summary": "去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米 AI …",
+      "source": "极客公园",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "http://www.geekpark.net/news/375290",
+      "titleEn": "Xiaomi's AI Glasses Pro Targets a Cooling Smart-Glasses Market",
+      "summaryEn": "After the first Xiaomi AI Glasses sold out in just over 20 days, the company has launched the Pro model. A Xiaomi executive had rated the original at 60 out of 100 and predicted the market would need three years to mature."
+    },
+    {
+      "title": "摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界",
+      "summary": "外媒 Android Headlines 今日曝光了摩托罗拉下一代耳夹式耳机，可以看到耳机上搭载了摄像头，报道称很可能是为联想 AI 助手 Qira 打造的。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/040/782.htm",
+      "titleEn": "Motorola Clip-On Earbuds With Camera Leak, Tied to Lenovo's Qira AI",
+      "summaryEn": "Android Headlines reported that Motorola's next clip-on earbuds will include a camera, likely built for Lenovo's Qira AI assistant."
+    },
+    {
+      "title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
+      "summary": "闲鱼官方今日发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/040/761.htm",
+      "titleEn": "Xianyu Bans Overseas LLM Accounts, Tokens and API Reselling",
+      "summaryEn": "The second-hand marketplace published rules governing AI-related goods and services, spelling out what can be listed and how transactions will be handled."
+    }
+  ],
+  "comment": "三条新闻指向同一件事：AI 正从实验室走进监管、产品和二手交易的现实环节。美联储盯风险、OpenAI 迭代遇冷、小米补课，说明落地比参数更考验人。",
+  "titleEn": "AI News | Fed Sets May 21 Financial-Stability Meeting + OpenAI's Astra Refresh Draws Mixed Reviews + Xiaomi Glasses Pro Arrives",
+  "summaryEn": "The Federal Reserve will convene a financial-stability conference on May 21, with AI and shifting household risk appetite on the agenda. OpenAI rolled out a new version of its Astra model just weeks after the last update, and early reactions were lukewarm. Xiaomi, meanwhile, launched its AI Glasses Pro a year and a half after the first generation sold out in 20 days.",
+  "commentEn": "All three stories point the same way: AI is moving from the lab into regulation, shipping products and second-hand marketplaces. The Fed watches for risk, OpenAI's refresh draws a shrug, and Xiaomi goes back to school — execution, not benchmarks, is now the real test."
+},
+{
   "date": "2026-12-11",
   "title": "AI新闻 | 韩股KOSPI跌4.5%芯片股受挫 + 谷歌14年老将克林格纳离职 + OpenAI聘Uber高管任CMO",
   "summary": "韩国股市KOSPI指数跌幅一度达到4.5%。此前，Nscale暂停建设一个Anthropic项目，引发市场对人工智能（AI）融资问题的新一轮担忧，芯片股跟随隔夜美股跌势下挫；据《商业内幕》今天（11 日）凌晨报道，在谷歌工作 14 年、几乎整个任职期间都在谷歌翻译团队的资深员工杰夫 · 克林格纳，因对 AI 发展速度感到担忧而决定离职；据媒体看到的一份内部备忘录，OpenAI已聘请Uber Technologies Inc．的资深营销高管Georgie Jeffreys出任下一任首席营销官。",
