@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-13",
+  "title": "AI新闻 | Anthropic入选纳斯达克100指数 + 华为称明年大模型迈向10T级 + WPS Comate主攻企业办公",
+  "summary": "交易所运营商纳斯达克周五表示，美国人工智能公司Anthropic将被纳入纳斯达克100指数，自2026年12月21日开盘前生效；过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势；现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。",
+  "newsItems": [
+    {
+      "title": "Anthropic将于12月21日加入纳斯达克100指数 CoreWeave将被移除",
+      "summary": "交易所运营商纳斯达克周五表示，美国人工智能公司Anthropic将被纳入纳斯达克100指数，自2026年12月21日开盘前生效。",
+      "source": "新浪财经",
+      "category": "AI投融资",
+      "categoryEn": "AI Investment & Financing",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcwvnf4229551.shtml",
+      "titleEn": "Anthropic to Join Nasdaq-100 on December 21, Replacing CoreWeave",
+      "summaryEn": "Nasdaq said Friday that Anthropic will be added to the Nasdaq-100 index before the open on December 21, 2026, while CoreWeave will be removed."
+    },
+    {
+      "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+      "summary": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势…",
+      "source": "雷锋网",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+      "titleEn": "WPS Comate's Enterprise Push: How Kingsoft Office Sells AI Office Tools to Businesses",
+      "summaryEn": "Kingsoft Office launched WPS Comate, an organization-level AI office agent, in July. It leverages its existing government and enterprise customer base and the ubiquity of word processing, spreadsheets and presentations, though enterprise AI deployment remains difficult."
+    },
+    {
+      "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
+      "summary": "现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/041/040.htm",
+      "titleEn": "Huawei's Zhang Xiwei: Domestic Models to Reach 10T Scale Next Year, Ascend to Improve Software Ecosystem",
+      "summaryEn": "At the 2026 Ascend Open Source Software Conference in Beijing, Huawei's Zhang Xiwei said domestic large models will accelerate toward 10T-scale next year, and Ascend will further improve software ecosystem usability to support next-generation model pretraining."
+    },
+    {
+      "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，在群聊中收发消息",
+      "summary": "DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开发者接口调整。新版本新增代码审阅页面，可集中查看和处理与用户相关的 PR，并在页面内与智能体协作审阅；同时加入 MCP 和 CLI 连接器管理能力，提供 L…",
+      "source": "IT之家",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.ithome.com/1/041/036.htm",
+      "titleEn": "DeepSeek Harness 0.3.0 Release Candidate Adds QQ, Telegram and Feishu Plugins",
+      "summaryEn": "DeepSeek Harness 0.3.0-rc.1 is out, adding a code review page, MCP and CLI connector management with official connectors for Linear, Notion, Tencent Docs, Feishu, WeCom, Tencent Meeting and DingTalk, plus remote collaboration and group-chat messaging support."
+    },
+    {
+      "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办",
+      "summary": "[中国，北京，12月12日]以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，在北京中关村国际创新中心成功举办。",
+      "source": "开源中国",
+      "category": "开源",
+      "categoryEn": "Open Source",
+      "url": "https://www.oschina.net/news/504237",
+      "titleEn": "2026 Ascend Open Source Software Conference Held in Beijing",
+      "summaryEn": "The 2026 Ascend Open Source Software Conference, themed 'AI New Era, Building a New Ecosystem,' was held at the Zhongguancun International Innovation Center in Beijing on December 12."
+    }
+  ],
+  "comment": "三条新闻指向同一件事：AI正从模型竞赛转向基础设施与场景落地。Anthropic进指数是资本层认可，华为押注10T级训练是算力层加码，WPS Comate则说明企业愿为提效买单，但落地仍难。",
+  "titleEn": "AI News | Anthropic Joins Nasdaq-100 + Huawei Eyes 10T-Scale Models + WPS Comate Targets Enterprise Office",
+  "summaryEn": "Anthropic will be added to the Nasdaq-100 index on December 21, replacing CoreWeave. Huawei's Zhang Xiwei said domestic large models will accelerate toward 10T-scale next year, with Ascend improving software usability to support next-generation pretraining. Meanwhile, Kingsoft Office is pushing its WPS Comate AI agent into organization-level office scenarios, betting on its enterprise customer base.",
+  "commentEn": "All three stories point the same way: AI is moving from model races to infrastructure and real-world deployment. Anthropic's index entry signals capital-market acceptance, Huawei's 10T-scale training bet doubles down on compute, and WPS Comate shows enterprises will pay for productivity gains, though rollout remains hard."
+},
+{
   "date": "2026-12-12",
   "title": "AI新闻 | 美联储5月21日议金融稳定风险 + OpenAI推Astra新版本反响不一 + 小米眼镜Pro发布补初代短板",
   "summary": "美联储理事丽莎·库克宣布，美联储将于5月21日举行一场会议，旨在探讨金融稳定相关问题。 此次会议将重点关注家庭参与金融市场的结构性变化及风险偏好上升...；OpenAI推出其最先进的Astra人工智能模型的新版本。就在几周前，该公司刚发布上一版本的更新，但市场反响不一。 OpenAI首席执行官萨姆·奥尔特曼周五在向记者介绍时表示...；去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米 AI 。",
