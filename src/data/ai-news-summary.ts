@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-14",
+  "title": "AI新闻 | 芯片担保融资破2320亿美元 + 美债美股随AI预期联动 + 陶哲轩称人类智力退居次席",
+  "summary": "依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。众多AI企业与新兴云厂商纷纷举债，采购英伟达、谷歌的AI处理器；美国国债的前景正日益与投资者对人工智能（AI）投资热潮可持续性的担忧交织在一起。 尽管交易员目前普遍押注美联储将在上周加息后于1月再次加息...；陶哲轩表示，AI 模型正在让人类智能“退位”。事实上，陶哲轩甚至开始质疑，在未来“意识”是否还会那么重要。“我们正处于一场认知领域的哥白尼式革命的开端。”这位加州大学洛杉矶分校（UCLA）的数学天才在最近接受世界科学节联合创始人、物理学家布莱恩 · 格林（Brian Greene）的采访时表示。IT之家注意到，陶哲轩以 16 世纪波兰天文学家尼古拉 · 哥白。",
+  "newsItems": [
+    {
+      "title": "AI芯片担保融资规模达2320亿美元 小摩预计到2031年需求将达数据中心融资的四倍",
+      "summary": "依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。众多AI企业与新兴云厂商纷纷举债，采购英伟达、谷歌的AI处理器。",
+      "source": "新浪财经",
+      "category": "AI投融资",
+      "categoryEn": "AI Investment & Financing",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwm1753228.shtml",
+      "titleEn": "Chip-Backed AI Financing Hits $232B, JPMorgan Sees 4x Data-Center Demand by 2031",
+      "summaryEn": "Debt secured by AI chip assets has topped $200 billion, with AI companies and upstart cloud providers borrowing to buy Nvidia and Google processors. JPMorgan expects related demand to reach four times current data-center financing by 2031."
+    },
+    {
+      "title": "美债与美股反向联动再现 AI成为关注焦点",
+      "summary": "美国国债的前景正日益与投资者对人工智能（AI）投资热潮可持续性的担忧交织在一起。 尽管交易员目前普遍押注美联储将在上周加息后于1月再次加息...",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwq4094002.shtml",
+      "titleEn": "Treasuries and Equities Move in Reverse Again as AI Takes Center Stage",
+      "summaryEn": "The outlook for US government debt is increasingly tied to investor doubts about whether the AI investment boom is sustainable. Traders are still betting on another Fed hike in January after last week's move."
+    },
+    {
+      "title": "陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心",
+      "summary": "陶哲轩表示，AI 模型正在让人类智能“退位”。事实上，陶哲轩甚至开始质疑，在未来“意识”是否还会那么重要。“我们正处于一场认知领域的哥白尼式革命的开端。”这位加州大学洛杉矶分校（UCLA）的数学天才在最近接受世界科学节联合创始人、物理学家布莱恩 · 格林（Brian Greene）的采访时表示。IT之家注意到，陶哲轩以 16 世纪波兰天文学家尼古拉 · 哥白…",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/041/269.htm",
+      "titleEn": "Terence Tao: AI Ends Humanity's Place at the Center of the Intellectual Universe",
+      "summaryEn": "The UCLA mathematician says AI models are demoting human intelligence and even questions whether consciousness will matter as much in future. He calls this the start of a Copernican revolution in cognition."
+    },
+    {
+      "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
+      "summary": "彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/041/262.htm",
+      "titleEn": "Apple's 2027 AI Lineup Leaks: First Smart Glasses and a HomeView Robot",
+      "summaryEn": "Bloomberg's Mark Gurman's Power On newsletter again details Apple's 2027 AI product slate, including its first smart glasses and a robot version of HomeView."
+    },
+    {
+      "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+      "summary": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和…",
+      "source": "雷锋网",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+      "titleEn": "Ant's ATEC2026 Puts Embodied AI Through a Mountain 'Turing Test'",
+      "summaryEn": "Near the start of Hong Kong's MacLehose Trail, 20 teams from Tsinghua, Peking University, UC Berkeley and others faced a 1 km mountain loop: off-road travel, litter pickup and sorting, and obstacle crossing, all within 60 minutes."
+    }
+  ],
+  "comment": "五条新闻连起来看，AI正同时改写三张表：资产负债表（芯片抵押借贷）、利率表（美债定价绑定AI预期）和认知坐标（陶哲轩的哥白尼式比喻）。热潮越靠债务堆，越怕现金流断。",
+  "titleEn": "AI News | Chip-Backed Debt Tops $232B + Treasuries Track AI Bets + Tao Says Human Intellect Dethroned",
+  "summaryEn": "Chip-collateralized financing has passed $200 billion as AI firms and neoclouds borrow to buy Nvidia and Google processors, with JPMorgan seeing demand quadrupling data-center financing by 2031. Treasury pricing is increasingly tangled with doubts about whether the AI investment wave can last. Meanwhile Terence Tao argues AI is pushing human intelligence off center stage, and Apple's 2027 roadmap and a Hong Kong robotics contest show the shift reaching products and physical terrain.",
+  "commentEn": "Read together, these stories show AI rewriting three ledgers at once: the balance sheet (chip-backed borrowing), the rate sheet (Treasuries now priced off AI expectations) and our sense of self (Tao's Copernican framing). The more this boom is built on debt, the more it hinges on cash flow holding up."
+},
+{
   "date": "2026-12-13",
   "title": "AI新闻 | Anthropic入选纳斯达克100指数 + 华为称明年大模型迈向10T级 + WPS Comate主攻企业办公",
   "summary": "交易所运营商纳斯达克周五表示，美国人工智能公司Anthropic将被纳入纳斯达克100指数，自2026年12月21日开盘前生效；过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势；现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。",
