@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-15",
+  "title": "AI新闻 | SK海力士赴日建芯片厂 + 佛罗里达查Meta Muse + 甲骨文GW级园区竣工",
+  "summary": "据报道，全球第二大内存芯片制造商韩国SK海力士计划建设其在日本的首座芯片制造厂。 日经新闻报道，该厂的投资额预计将达数千亿日元；美国佛罗里达州总检察长詹姆斯·乌斯迈尔（James Uthmeier）当地时间周一表示，其办公室已向Meta Platforms发出传票，涉及该公司新推出的AI智能体“Muse”；Oracle（甲骨文）在当地时间 14 日的 FY2027Q2 财报新闻稿中宣布，其位于美国得克萨斯州阿比林 (Abilene) 的 GW 级 AI 数据中心园区已实现竣工。",
+  "newsItems": [
+    {
+      "title": "韩国SK海力士拟斥资数千亿日元在日本建芯片厂",
+      "summary": "据报道，全球第二大内存芯片制造商韩国SK海力士计划建设其在日本的首座芯片制造厂。 日经新闻报道，该厂的投资额预计将达数千亿日元。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeemct4363384.shtml",
+      "titleEn": "SK Hynix plans first Japan chip plant",
+      "summaryEn": "The world's No. 2 memory maker intends to build its first Japanese fab, with Nikkei reporting an investment in the hundreds of billions of yen."
+    },
+    {
+      "title": "美国佛罗里达州就隐私问题对Meta智能体Muse展开调查",
+      "summary": "美国佛罗里达州总检察长詹姆斯·乌斯迈尔（James Uthmeier）当地时间周一表示，其办公室已向Meta Platforms发出传票，涉及该公司新推出的AI智能体“Muse”。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeemcv2069952.shtml",
+      "titleEn": "Florida subpoenas Meta over Muse privacy",
+      "summaryEn": "Attorney General James Uthmeier's office has issued a subpoena to Meta Platforms concerning its newly launched AI agent Muse."
+    },
+    {
+      "title": "Oracle 官宣美国得克萨斯州阿比林 GW 级 AI 数据中心园区竣工，云容量正提前交付",
+      "summary": "Oracle（甲骨文）在当地时间 14 日的 FY2027Q2 财报新闻稿中宣布，其位于美国得克萨斯州阿比林 (Abilene) 的 GW 级 AI 数据中心园区已实现竣工。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/041/843.htm",
+      "titleEn": "Oracle completes GW-scale Abilene AI campus",
+      "summaryEn": "Oracle announced in its FY2027 Q2 release that its gigawatt-class AI data center campus in Abilene, Texas, is finished, with cloud capacity being handed over early."
+    },
+    {
+      "title": "主打“自研 + 人人可用”，韩国总统李在明官宣“全民 AI”今日上线",
+      "summary": "北京时间今天（15 日）上午，韩国总统李在明在 X 平台宣布，备受期待的韩国自主研发人工智能模型 ——“全民 AI”，将在当地时间上午 10 时正式迈出第一步。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/041/841.htm",
+      "titleEn": "South Korea launches national 'AI for All'",
+      "summaryEn": "President Lee Jae-myung announced on X that Korea's self-developed AI model, billed as open to everyone, went live at 10 a.m. local time."
+    },
+    {
+      "title": "GPT-6.3 冲击波，又让这几个行业开始震颤了",
+      "summary": "作者｜桦林舞王 编辑｜靖宇 只花 1.75 美元，等上 10 分 13 秒，你就能得到一只解剖结构完整、表面肌理细腻的 3D 霸王龙。",
+      "source": "极客公园",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "http://www.geekpark.net/news/375371",
+      "titleEn": "GPT-6.3 rattles several industries",
+      "summaryEn": "A 3D T. rex with detailed anatomy and surface texture can now be generated for $1.75 in about ten minutes, raising questions for the industries it touches."
+    }
+  ],
+  "comment": "算力正从云端落到土地和电力上：海力士补芯片、甲骨文交园区，而监管已开始追问智能体的隐私边界。",
+  "titleEn": "AI News | SK Hynix builds Japan fab + Florida probes Meta Muse + Oracle GW campus done",
+  "summaryEn": "SK Hynix plans its first Japanese chip plant, with investment expected in the hundreds of billions of yen. Florida's attorney general has subpoenaed Meta over privacy concerns tied to its new AI agent Muse. Oracle says its gigawatt-scale AI data center campus in Abilene, Texas, is complete, with cloud capacity arriving ahead of schedule.",
+  "commentEn": "Compute is turning into land and power: SK Hynix adds chips, Oracle delivers a campus, while regulators start asking where agent privacy ends."
+},
+{
   "date": "2026-12-14",
   "title": "AI新闻 | 芯片担保融资破2320亿美元 + 美债美股随AI预期联动 + 陶哲轩称人类智力退居次席",
   "summary": "依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。众多AI企业与新兴云厂商纷纷举债，采购英伟达、谷歌的AI处理器；美国国债的前景正日益与投资者对人工智能（AI）投资热潮可持续性的担忧交织在一起。 尽管交易员目前普遍押注美联储将在上周加息后于1月再次加息...；陶哲轩表示，AI 模型正在让人类智能“退位”。事实上，陶哲轩甚至开始质疑，在未来“意识”是否还会那么重要。“我们正处于一场认知领域的哥白尼式革命的开端。”这位加州大学洛杉矶分校（UCLA）的数学天才在最近接受世界科学节联合创始人、物理学家布莱恩 · 格林（Brian Greene）的采访时表示。IT之家注意到，陶哲轩以 16 世纪波兰天文学家尼古拉 · 哥白。",
