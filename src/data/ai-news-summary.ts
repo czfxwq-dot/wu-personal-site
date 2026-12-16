@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-16",
+  "title": "AI新闻 | 来福谐波涨12%因GPT-6.3提速验证 + 百度文心智能体平台年底停运 + 英伟达股价腰斩市值蒸发2.9万亿",
+  "summary": "来福谐波（03952）早盘大涨超12%，截至发稿，股价上涨12.27%，现报26.72港元，成交额535.764万港元；百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用，用户如有需要请提前做好备份及迁移；当地时间周二，英伟达股价下跌 3.56%，跌破每股 120 美元（IT之家注：现汇率约合 804.9 元人民币）。",
+  "newsItems": [
+    {
+      "title": "来福谐波早盘大涨超12% GPT-6.3 Astra推动机器人验证提速",
+      "summary": "来福谐波（03952）早盘大涨超12%，截至发稿，股价上涨12.27%，现报26.72港元，成交额535.764万港元。",
+      "source": "新浪财经",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-16/doc-inkehukt1924686.shtml",
+      "titleEn": "Laifu Harmonic jumps 12% as GPT-6.3 speeds robot validation",
+      "summaryEn": "Laifu Harmonic (03952) rose more than 12% in early trading to HK$26.72, with turnover of HK$5.36 million, driven by GPT-6.3 accelerating robot validation."
+    },
+    {
+      "title": "百度文心智能体平台宣布 12 月 31 日停运，插件、工作流等将无法使用",
+      "summary": "百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用，用户如有需要请提前做好备份及迁移。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/042/616.htm",
+      "titleEn": "Baidu Wenxin agent platform to cease operations on Dec 31",
+      "summaryEn": "Baidu announced its Wenxin agent platform will stop operating at 0:00 on December 31, 2026, after which agents, plugins, workflows, knowledge bases and related services will be unavailable; users are advised to back up and migrate."
+    },
+    {
+      "title": "英伟达股价 49 个交易日自历史高位腰斩，市值蒸发 2.9 万亿美元",
+      "summary": "当地时间周二，英伟达股价下跌 3.56%，跌破每股 120 美元（IT之家注：现汇率约合 804.9 元人民币）。",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/042/615.htm",
+      "titleEn": "Nvidia halves from record high in 49 trading days, $2.9T erased",
+      "summaryEn": "Nvidia fell 3.56% on Tuesday, dropping below $120 per share, capping a 49-trading-day decline of about 50% from its all-time high and erasing $2.9 trillion in market value."
+    },
+    {
+      "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+      "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。▲12月14日，美团上线旗下AI浏览器Ta…",
+      "source": "雷锋网",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+      "titleEn": "Meituan launches Tabbit 2.0 AI browser, Chinese name 'Yewen'",
+      "summaryEn": "Meituan released Tabbit 2.0, now named 'Yewen' in Chinese, extending AI execution from the cloud to the local machine with a local task mode and one-sentence app building, plus a Linux client and multi-account data isolation."
+    },
+    {
+      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
+      "summary": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。相比文远知行的…",
+      "source": "雷锋网",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
+      "titleEn": "Jingshuo CEO Huo Da: data infrastructure for physical AI",
+      "summaryEn": "Huo Da, WeRide's employee No. 1, now leads Jingshuo Technology, building data infrastructure covering collection, processing, training, simulation and evaluation to support rapid model iteration for autonomous driving and beyond."
+    }
+  ],
+  "comment": "GPT-6.3推高机器人验证效率，百度却关停智能体平台，英伟达腰斩——AI从模型军备转向应用落地，基础设施与场景能力才是下一轮分水岭。",
+  "titleEn": "AI News | Laifu Harmonic jumps 12% on GPT-6.3 validation boost + Baidu Wenxin agent platform to shut down + Nvidia halves, $2.9T market value erased",
+  "summaryEn": "Laifu Harmonic surged over 12% as GPT-6.3 accelerates robot validation, while Baidu announced its Wenxin agent platform will stop operating at the end of 2026. Meanwhile, Nvidia's stock has halved from its record high in 49 trading days, wiping out $2.9 trillion in market value. Meituan launched Tabbit 2.0 AI browser with local task execution, and Jing Shuo Technology's CEO discussed data infrastructure for physical AI.",
+  "commentEn": "GPT-6.3 speeds robot validation while Baidu shuts its agent platform and Nvidia halves—AI is pivoting from model arms race to real-world deployment, where infrastructure and scenario capability decide the next winners."
+},
+{
   "date": "2026-12-15",
   "title": "AI新闻 | SK海力士赴日建芯片厂 + 佛罗里达查Meta Muse + 甲骨文GW级园区竣工",
   "summary": "据报道，全球第二大内存芯片制造商韩国SK海力士计划建设其在日本的首座芯片制造厂。 日经新闻报道，该厂的投资额预计将达数千亿日元；美国佛罗里达州总检察长詹姆斯·乌斯迈尔（James Uthmeier）当地时间周一表示，其办公室已向Meta Platforms发出传票，涉及该公司新推出的AI智能体“Muse”；Oracle（甲骨文）在当地时间 14 日的 FY2027Q2 财报新闻稿中宣布，其位于美国得克萨斯州阿比林 (Abilene) 的 GW 级 AI 数据中心园区已实现竣工。",
