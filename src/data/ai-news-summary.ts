@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-17",
+  "title": "AI新闻 | 三星SDI马来西亚投36亿美元 + Anthropic拟筹170亿买英伟达芯片 + GPT-6.3还原碎纸文件",
+  "summary": "马来西亚森美兰州首席部长伊斯梅尔·拉西姆（Ismail Lasim）表示，在本月初赴韩国进行投资推介活动后，三星SDI提议在森美兰半导体谷（Negeri Sembilan Semiconductor...；韩国Kospi指数一度上涨3%，芯片股跟随隔夜美股走高。 Kospi指数涨幅目前收窄至约1.6%。 SK海力士、三星电子等公司对股指拉动最大；科技媒体 NeoWin 昨日（12 月 16 日）发布博文，在 OpenAI 发布 Skydive 不到 48 小时，开发者 @WalidBou07 成功借助 Skydive 逆向自身，并在 30 分钟内做出了免费开源的 macOS 替代方案 Freefall。",
+  "newsItems": [
+    {
+      "title": "三星SDI提议在马来西亚森美兰州投资36亿美元进行扩建",
+      "summary": "马来西亚森美兰州首席部长伊斯梅尔·拉西姆（Ismail Lasim）表示，在本月初赴韩国进行投资推介活动后，三星SDI提议在森美兰半导体谷（Negeri Sembilan Semiconductor...",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxiy1003325.shtml",
+      "titleEn": "Samsung SDI proposes $3.6B expansion in Negeri Sembilan, Malaysia",
+      "summaryEn": "Malaysia's Negeri Sembilan chief minister said Samsung SDI floated a $3.6 billion expansion in the state's semiconductor valley, following a Korean investment roadshow earlier this month."
+    },
+    {
+      "title": "韩国Kospi指数上涨 芯片股走升",
+      "summary": "韩国Kospi指数一度上涨3%，芯片股跟随隔夜美股走高。 Kospi指数涨幅目前收窄至约1.6%。 SK海力士、三星电子等公司对股指拉动最大。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxkf7380326.shtml",
+      "titleEn": "Kospi climbs as chip stocks follow Wall Street higher",
+      "summaryEn": "Korea's Kospi rose as much as 3% before paring gains to roughly 1.6%, with SK Hynix and Samsung Electronics driving the index after a strong overnight session in US chip shares."
+    },
+    {
+      "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
+      "summary": "科技媒体 NeoWin 昨日（12 月 16 日）发布博文，在 OpenAI 发布 Skydive 不到 48 小时，开发者 @WalidBou07 成功借助 Skydive 逆向自身，并在 30 分钟内做出了免费开源的 macOS 替代方案 Freefall。",
+      "source": "IT之家",
+      "category": "开源",
+      "categoryEn": "Open Source",
+      "url": "https://www.ithome.com/1/043/212.htm",
+      "titleEn": "Six open-source rivals emerge within 48 hours of OpenAI's Skydive",
+      "summaryEn": "Days after OpenAI unveiled its high-priced computer-controlling agent Skydive, developers released free alternatives, including a macOS clone built in 30 minutes by reverse-engineering the tool itself."
+    },
+    {
+      "title": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片",
+      "summary": "据路透社报道，一位知情人士当地时间周三透露，Anthropic 正在洽谈筹集约 170 亿美元（IT之家注：现汇率约合 1,141.02 亿元人民币）的资金，用于从英伟达（Nvidia）购买芯片。",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/043/211.htm",
+      "titleEn": "Anthropic in talks to raise about $17B for Nvidia chips",
+      "summaryEn": "Reuters reported that Anthropic is negotiating roughly $17 billion in funding earmarked for purchasing Nvidia chips, a sign of how directly AI labs are now financing hardware."
+    },
+    {
+      "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+      "summary": "原生多模态的强大，从 “看到什么”，进化到 “还原发生了什么”。 作者丨高允毅 编辑丨岑 峰 这两天，GPT-6.3 Astra 的各类实测在全网刷屏，其中流量最高的“ AI 还原碎纸机碎片”的实验，有 2420 万播放量。做实验的博主叫 Thijs Simonian，斯坦福计算机系毕业，曾在 OpenAI 机器人部门任职，主导过不少出圈的 AI 物理交互实…",
+      "source": "雷锋网",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+      "titleEn": "GPT-6.3 Astra can rebuild shredded documents in 20 minutes",
+      "summaryEn": "A viral experiment fed a photo of P-4 shredder confetti into GPT-6.3 Astra with no prompt; the model reconstructed the original documents, raising fresh questions about physical privacy."
+    }
+  ],
+  "comment": "钱正涌向芯片与算力：三星扩产、Anthropic 举债买卡，而 GPT-6.3 已能复原碎纸文件，隐私防线比投资节奏更值得中小企业警惕。",
+  "titleEn": "AI News | Samsung SDI's $3.6B Malaysia plant + Anthropic seeks $17B for Nvidia chips + GPT-6.3 reconstructs shredded files",
+  "summaryEn": "Samsung SDI has proposed a $3.6 billion expansion at Malaysia's Negeri Sembilan semiconductor valley, and Korean chip stocks rallied on the news. Anthropic is reportedly in talks to raise about $17 billion specifically to buy Nvidia chips. Meanwhile, OpenAI's Skydive agent spawned at least six open-source clones within 48 hours, and a viral test showed GPT-6.3 Astra reassembling shredded documents in about 20 minutes.",
+  "commentEn": "Capital is pouring into chips and compute—Samsung expanding, Anthropic borrowing to buy GPUs—while GPT-6.3 can already piece shredded documents back together. For smaller firms, the privacy risk is moving faster than the investment cycle."
+},
+{
   "date": "2026-12-16",
   "title": "AI新闻 | 来福谐波涨12%因GPT-6.3提速验证 + 百度文心智能体平台年底停运 + 英伟达股价腰斩市值蒸发2.9万亿",
   "summary": "来福谐波（03952）早盘大涨超12%，截至发稿，股价上涨12.27%，现报26.72港元，成交额535.764万港元；百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用，用户如有需要请提前做好备份及迁移；当地时间周二，英伟达股价下跌 3.56%，跌破每股 120 美元（IT之家注：现汇率约合 804.9 元人民币）。",
