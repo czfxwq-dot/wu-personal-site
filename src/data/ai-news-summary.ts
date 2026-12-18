@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-18",
+  "title": "AI新闻 | 多Agent删八成提示词仍更聪明 + Replit近亿美元收购Cline + 微软WinUI核心人物离职",
+  "summary": "开发者 Snowdev9909 宣布成功令苹果 iPhone SE 运行 iOS 6.1.4 系统，并实现 GPU Metal 加速，该项目目前已发布在 GitHub，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE 上，IT之家附地址（https://github.com/KiwiOnGit/Ske；科技媒体 Windows Latest 昨日（12 月 17 日）发布博文，报道称鲁迪 · 胡恩（Rudy Huyn）宣布从微软离职，恐影响 Windows 11 原生 WinUI 生态开发；1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。",
+  "newsItems": [
+    {
+      "title": "开发者成功在苹果 iPhone SE 上运行 iOS 6.1.4：支持 GPU Metal 加速、已放出快捷安装工具",
+      "summary": "开发者 Snowdev9909 宣布成功令苹果 iPhone SE 运行 iOS 6.1.4 系统，并实现 GPU Metal 加速，该项目目前已发布在 GitHub，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE 上，IT之家附地址（https://github.com/KiwiOnGit/Ske…",
+      "source": "IT之家",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.ithome.com/1/043/812.htm",
+      "titleEn": "iPhone SE Runs iOS 6.1.4 with Metal GPU Acceleration",
+      "summaryEn": "Developer Snowdev9909 got iOS 6.1.4 running on an iPhone SE with GPU Metal acceleration, and released a quick-install tool on GitHub for Linux and macOS."
+    },
+    {
+      "title": "微软 Win11 原生应用团队成立不到 9 个月，灵魂人物宣布离职",
+      "summary": "科技媒体 Windows Latest 昨日（12 月 17 日）发布博文，报道称鲁迪 · 胡恩（Rudy Huyn）宣布从微软离职，恐影响 Windows 11 原生 WinUI 生态开发。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/043/811.htm",
+      "titleEn": "Rudy Huyn Leaves Microsoft Under Nine Months After WinUI Team Formed",
+      "summaryEn": "Rudy Huyn, the driving force behind Microsoft's Windows 11 native app team, announced his departure, raising concerns about the future of the WinUI ecosystem."
+    },
+    {
+      "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+      "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。",
+      "source": "雷锋网",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "titleEn": "Anthropic Harness: Cutting 80% of Prompts Makes Agents Smarter",
+      "summaryEn": "In Anthropic's Harness experiment, 1,000 agents built five SQL tables to share tasks and notes, using only one-third of the output tokens of the previous approach."
+    },
+    {
+      "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
+      "summary": "AI公司破产，用户数据正面临合规红线问题 作者丨高允毅 编辑丨岑 峰 在币圈总是“割人”的“孙割”孙宇晨，这一次被人挡在了门外。",
+      "source": "雷锋网",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
+      "titleEn": "Character.AI Rejects Sun Yuchen's Extra $15.3M Offer",
+      "summaryEn": "Character.AI turned down an offer that would have paid $15.3 million more from Justin Sun, as user-data compliance red lines complicate the deal."
+    },
+    {
+      "title": "Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队",
+      "summary": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值…",
+      "source": "开源中国",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.oschina.net/news/504370/cline-joining-replit",
+      "titleEn": "Replit Acquires Open-Source AI Coding Tool Cline for Nearly $100M",
+      "summaryEn": "Replit confirmed the acquisition of Cline, a 17-person team, at a price not far from Cline's $110 million valuation—roughly $6.5 million per person."
+    }
+  ],
+  "comment": "今天的信号很一致：AI 的胜负手正从堆提示词转向组织与协作——Anthropic 用 1000 个 Agent 自建协作表，Replit 花近亿美元买 17 人团队。",
+  "titleEn": "AI News | Agents Get Smarter After Cutting 80% of Prompts + Replit Buys Cline for Nearly $100M + Microsoft WinUI Leader Departs",
+  "summaryEn": "Anthropic found that removing 80% of prompts made its agents smarter, with 1,000 agents building five SQL tables to share tasks and notes. Replit acquired the 17-person open-source coding tool Cline for close to $100 million. Meanwhile, the key figure behind Microsoft's Windows 11 native app team left less than nine months after it was formed.",
+  "commentEn": "Today's signal is consistent: AI advantage is shifting from piling on prompts to organization and collaboration—Anthropic has 1,000 agents build their own coordination tables, while Replit pays nearly $100M for a 17-person team."
+},
+{
   "date": "2026-12-17",
   "title": "AI新闻 | 三星SDI马来西亚投36亿美元 + Anthropic拟筹170亿买英伟达芯片 + GPT-6.3还原碎纸文件",
   "summary": "马来西亚森美兰州首席部长伊斯梅尔·拉西姆（Ismail Lasim）表示，在本月初赴韩国进行投资推介活动后，三星SDI提议在森美兰半导体谷（Negeri Sembilan Semiconductor...；韩国Kospi指数一度上涨3%，芯片股跟随隔夜美股走高。 Kospi指数涨幅目前收窄至约1.6%。 SK海力士、三星电子等公司对股指拉动最大；科技媒体 NeoWin 昨日（12 月 16 日）发布博文，在 OpenAI 发布 Skydive 不到 48 小时，开发者 @WalidBou07 成功借助 Skydive 逆向自身，并在 30 分钟内做出了免费开源的 macOS 替代方案 Freefall。",
