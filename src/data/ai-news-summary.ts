@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-19",
+  "title": "AI新闻 | Anthropic数学家为证明致歉 + 2027考研347万人防AI作弊 + 美国6.1%家庭为AI付费",
+  "summary": "Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉；据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行，成绩预计明年 1 月底前公布，考生可以提前了解相关安排，留出充足时间备战复试。2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 月 19 日考两门，上午是思想政治理论或；据机构a16z，数据显示，美国AI付费增长正在加速，但未来仍有很大空间。 渗透率持续提速 截至11月底，在PNC金融服务集团的抽样样本里，美国有6.1%的家庭为AI付费。",
+  "newsItems": [
+    {
+      "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+      "summary": "Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/044/403.htm",
+      "titleEn": "Anthropic researcher apologizes over 'cryptic' proofs, half blaming Claude",
+      "summaryEn": "Levent Alpöge, a math researcher at Anthropic, posted an apology on X for a month of puzzling posts and hard-to-follow proofs, splitting responsibility between himself and Claude."
+    },
+    {
+      "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”",
+      "summary": "据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行，成绩预计明年 1 月底前公布，考生可以提前了解相关安排，留出充足时间备战复试。2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 月 19 日考两门，上午是思想政治理论或…",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/044/402.htm",
+      "titleEn": "China's 2027 grad exam opens with 3.47M candidates, AI cheating crackdown",
+      "summaryEn": "The national postgraduate entrance exam began with 3.47 million registrants across 12,000 exam rooms; the education ministry is tightening checks on smart devices and AI model-assisted cheating."
+    },
+    {
+      "title": "机构：美国AI付费增长正在加速，但未来仍有很大空间",
+      "summary": "据机构a16z，数据显示，美国AI付费增长正在加速，但未来仍有很大空间。 渗透率持续提速 截至11月底，在PNC金融服务集团的抽样样本里，美国有6.1%的家庭为AI付费。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/tech/2026-12-19/doc-inkerrvp0889766.shtml",
+      "titleEn": "a16z: U.S. AI paying adoption speeding up, 6.1% of households pay",
+      "summaryEn": "Sampling from PNC Financial Services shows 6.1% of U.S. households paid for AI by end-November, with growth accelerating but ample room left."
+    },
+    {
+      "title": "Anthropic将暂停下一代Opus大模型预训练工作",
+      "summary": "Anthropic将停止大语言模型预训练相关研发，涵盖数据、分词器、模型架构、优化器以及规模扩展等，先从下一代Opus模型着手。",
+      "source": "新浪财经",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5498430.shtml",
+      "titleEn": "Anthropic to pause pre-training of next-generation Opus",
+      "summaryEn": "Anthropic is halting pre-training research spanning data, tokenizers, architecture, optimizers and scaling, starting with its next Opus model."
+    },
+    {
+      "title": "MDSS v0.5.0 发布：让 AI 照着内部后台，直接写出 Vue 与 AntD",
+      "summary": "由 OSCHINA 团队开源，面向 AI 工具的开源设计引擎 MDSS 现已发布 v0.5.0，支持带登录态抓取内部后台并生成本地产品档案，保存前自动脱敏；代码输出扩展至 7 种主流前端技术栈，同时提供后台版本提醒与一键安全升级。",
+      "source": "开源中国",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.oschina.net/news/504396",
+      "titleEn": "MDSS v0.5.0 lets AI read internal admin panels and emit Vue, AntD code",
+      "summaryEn": "The OSCHINA open-source design engine MDSS v0.5.0 can log into internal backends, auto-mask sensitive data, and output code across seven front-end stacks with version alerts and one-click upgrades."
+    }
+  ],
+  "comment": "Anthropic一边因模型产出不可读证明向数学界致歉，一边叫停下一代Opus预训练，说明能力竞赛正撞上可信度与成本的天花板；同期考研防AI作弊、美国家庭付费率仅6.1%，落地仍要靠合规与付费习惯。",
+  "titleEn": "AI News | Anthropic mathematician apologizes for proofs + 3.47M China grad exam takers face AI cheating + 6.1% US households pay for AI",
+  "summaryEn": "An Anthropic math researcher publicly apologized to the mathematics community for a month of confusing posts and opaque proofs, partly blaming the company's own Claude. China's 2027 postgraduate entrance exam opened with 3.47 million candidates, and regulators stepped up screening for AI-powered cheating devices. a16z data shows U.S. AI paying adoption accelerating but still thin, with 6.1% of households paying as of late November.",
+  "commentEn": "Anthropic is apologizing for unreadable proofs while halting pre-training for its next Opus, a sign that capability races are hitting credibility and cost ceilings. Meanwhile exam boards police AI cheating and only 6.1% of U.S. households pay for AI, so adoption still depends on compliance and paying habits."
+},
+{
   "date": "2026-12-18",
   "title": "AI新闻 | 多Agent删八成提示词仍更聪明 + Replit近亿美元收购Cline + 微软WinUI核心人物离职",
   "summary": "开发者 Snowdev9909 宣布成功令苹果 iPhone SE 运行 iOS 6.1.4 系统，并实现 GPU Metal 加速，该项目目前已发布在 GitHub，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE 上，IT之家附地址（https://github.com/KiwiOnGit/Ske；科技媒体 Windows Latest 昨日（12 月 17 日）发布博文，报道称鲁迪 · 胡恩（Rudy Huyn）宣布从微软离职，恐影响 Windows 11 原生 WinUI 生态开发；1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。",
