@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-20",
+  "title": "AI新闻 | 华尔街激辩4.5万亿蒸发 + GPT-6.3听声修车 + Anthropic开源Rattle语言",
+  "summary": "华尔街将铭记2026年，因为这一年人工智能（AI）交易热潮出现了裂痕，至少暂时如此。 从对数万亿美元支出的担忧，到对建设数据中心的顾虑，再到英伟达的混乱...；12 月 19 日消息，万万没想到，程序员还没来得及转行学汽修，AI 已经先学会了。爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给；Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。",
+  "newsItems": [
+    {
+      "title": "AI热潮是暂歇还是幻灭？4.5万亿美元市值蒸发引发华尔街激辩",
+      "summary": "华尔街将铭记2026年，因为这一年人工智能（AI）交易热潮出现了裂痕，至少暂时如此。 从对数万亿美元支出的担忧，到对建设数据中心的顾虑，再到英伟达的混乱...",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketkex9928357.shtml",
+      "titleEn": "Wall Street Debates Whether AI Boom Is Pausing or Busting After $4.5 Trillion Wipeout",
+      "summaryEn": "The AI trade showed cracks in 2026, with $4.5 trillion in market value erased. Investors are arguing over whether concerns about trillion-dollar spending, data center buildouts and Nvidia's turmoil signal a pause or a full bust."
+    },
+    {
+      "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+      "summary": "12 月 19 日消息，万万没想到，程序员还没来得及转行学汽修，AI 已经先学会了。爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给…",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/044/632.htm",
+      "titleEn": "OpenAI's GPT-6.3 Astra Can Diagnose Car Faults by Sound",
+      "summaryEn": "A user fed a recording of an odd car noise to GPT-6.3 Astra, which identified a worn outer CV joint and built an interactive 3D model explaining the failure. It got 5 of 6 test cases right on the first try, with the correct answer appearing as the second choice in the remaining case."
+    },
+    {
+      "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+      "summary": "Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。",
+      "source": "IT之家",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.ithome.com/1/044/616.htm",
+      "titleEn": "Anthropic Open-Sources Rattle, a Rust-Like Language for AI Coding",
+      "summaryEn": "Anthropic released Rattle on GitHub in preview form, aimed at AI coding. The project includes an AnTT theorem prover and a formal x86 model."
+    },
+    {
+      "title": "曹远征谈AI：在伦理和治理上控制AI发展已变成经济学问题",
+      "summary": "12月19日消息，在今天举行的中国宏观经济论坛（CMF）创建二十周年——CMF二十周年系列丛书发布会暨宏观热点圆桌对谈期间，清华大学经济管理学院实践访问教授曹远征谈到AI。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/chanjing/cyxw/2026-12-19/doc-inkestih0143512.shtml",
+      "titleEn": "Cao Yuanzheng: Controlling AI on Ethics and Governance Is Now an Economics Problem",
+      "summaryEn": "Speaking at a China Macroeconomy Forum event, Tsinghua professor Cao Yuanzheng argued that governing AI on ethical and regulatory grounds has become an economic question."
+    },
+    {
+      "title": "zblogMCP服务管家发布，让 AI 读懂你的网站",
+      "summary": "MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了 zblogMCP服务管家：装上它，支持 MCP 的 AI 客户端就能在 ApiKey 授权范围内读写博客的文章、分类、标签、媒体和评论。给 AI 一把有边界的钥匙，而不是把后台账号交出去。一起来看看呗~ 要求 Z-BlogPHP 1.7.…",
+      "source": "开源中国",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.oschina.net/news/504404",
+      "titleEn": "zblogMCP Service Manager Lets AI Clients Read and Write Your Blog",
+      "summaryEn": "Developer @玄火 built zblogMCP Service Manager on the Model Context Protocol, letting MCP-enabled AI clients read and write posts, categories, tags, media and comments within an API key's authorization scope. It requires Z-BlogPHP 1.7.0 Tenet or later."
+    }
+  ],
+  "comment": "AI正从单点突破走向系统博弈：资本退潮、能力下沉到汽修、工具链开源，三条线共同指向落地成本与可靠性成为下一阶段胜负手。",
+  "titleEn": "AI News | Wall Street Debates $4.5T Wipeout + GPT-6.3 Diagnoses Cars by Sound + Anthropic Open-Sources Rattle",
+  "summaryEn": "Wall Street is split over whether the $4.5 trillion market value wipeout marks a pause or a bust in the AI trade. Meanwhile, OpenAI's GPT-6.3 Astra can diagnose car faults from sound alone, and Anthropic has open-sourced Rattle, a Rust-like language built for AI coding.",
+  "commentEn": "AI is shifting from breakthrough moments to systemic competition: capital pullback, capability reaching auto repair, and open toolchains all point to deployment cost and reliability as the next battleground."
+},
+{
   "date": "2026-12-19",
   "title": "AI新闻 | Anthropic数学家为证明致歉 + 2027考研347万人防AI作弊 + 美国6.1%家庭为AI付费",
   "summary": "Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉；据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行，成绩预计明年 1 月底前公布，考生可以提前了解相关安排，留出充足时间备战复试。2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 月 19 日考两门，上午是思想政治理论或；据机构a16z，数据显示，美国AI付费增长正在加速，但未来仍有很大空间。 渗透率持续提速 截至11月底，在PNC金融服务集团的抽样样本里，美国有6.1%的家庭为AI付费。",
