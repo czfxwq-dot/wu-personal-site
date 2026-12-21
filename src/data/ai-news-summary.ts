@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-21",
+  "title": "AI新闻 | 无矩阵乘法推理降耗96% + 雄安一号卫星在轨验证智算载荷 + Adobe助智能体购物",
+  "summary": "尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心。不过，加州大学圣克鲁兹分校的工程师正在研发一项降低 AI 推理能耗的新技术，有望让智能手机、可；鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 ——“雄安一号”（鸿鹄 03 星）圆满完成“天基智算载荷 1.0”在轨测试；智谱（02513）公布，于2026年12月18日，公司根据2026年度股份激励计划授予涉及合共约84.1万股H股的奖励，惟须待激励对象接纳后方可作实。",
+  "newsItems": [
+    {
+      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+      "summary": "尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心。不过，加州大学圣克鲁兹分校的工程师正在研发一项降低 AI 推理能耗的新技术，有望让智能手机、可…",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/044/876.htm",
+      "titleEn": "Matrix-free LLM inference cuts energy use by over 96%",
+      "summaryEn": "Engineers at UC Santa Cruz replaced matrix multiplication with a simpler method in language-model inference, slashing energy consumption by more than 96% and potentially enabling local LLMs on smartphones and wearables."
+    },
+    {
+      "title": "太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话",
+      "summary": "鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 ——“雄安一号”（鸿鹄 03 星）圆满完成“天基智算载荷 1.0”在轨测试。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/044/875.htm",
+      "titleEn": "Xiong'an-1 completes in-orbit test of space AI payload",
+      "summaryEn": "Hongqing Technology said its Xiong'an-1 (Honghu-03) satellite finished in-orbit testing of the Tiangong Intelligent Computing Payload 1.0, which also supports SMS-style dialogue with onboard AI."
+    },
+    {
+      "title": "智谱授出涉及合共约84.1万股H股的奖励",
+      "summary": "智谱（02513）公布，于2026年12月18日，公司根据2026年度股份激励计划授予涉及合共约84.1万股H股的奖励，惟须待激励对象接纳后方可作实。",
+      "source": "新浪财经",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-21/doc-inkevxve3141071.shtml",
+      "titleEn": "Zhipu grants about 841,000 H-share awards",
+      "summaryEn": "Zhipu (02513) granted awards covering roughly 841,000 H shares under its 2026 share incentive plan on December 18, 2026, subject to acceptance by the grantees."
+    },
+    {
+      "title": "Adobe推出AI智能体购物优化功能",
+      "summary": "个人 AI 智能体对消费者商品搜索、比价和购买决策的影响正在扩大。然而，现有在线商城是以人类使用为前提设计的，因此 AI 智能体在检索信息或处理支付时经常出现错误。",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxve3134010.shtml",
+      "titleEn": "Adobe adds AI-agent shopping optimization",
+      "summaryEn": "Adobe introduced features to help online stores serve AI shopping agents, addressing errors agents hit when retrieving information or processing payments on sites designed for human shoppers."
+    },
+    {
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "source": "量子位",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "titleEn": "OpenAI early backer warns of 10x AI acceleration by 2027",
+      "summaryEn": "A widely shared essay argues AI usage is splitting into 99% casual chat users, 1% AI-native power users, and 0.0001% frontier-lab insiders, with a 10x acceleration projected by 2027."
+    }
+  ],
+  "comment": "算力正从“堆规模”转向“省电、上天、进流程”：无矩阵乘法让终端本地跑模型，卫星把算力搬上轨道，Adobe 则把智能体接入购物环节。对中小企业而言，真正的门槛不是买卡，而是找到能省钱、能落地的场景。",
+  "titleEn": "AI News | Matrix-free inference cuts energy 96% + Xiong'an-1 tests space AI payload + Adobe optimizes agent shopping",
+  "summaryEn": "UC Santa Cruz engineers dropped matrix multiplication from LLM inference, cutting energy use by over 96% and opening a path to running models on phones and wearables. China's Xiong'an-1 satellite completed in-orbit testing of its spaceborne intelligent-computing payload, including SMS dialogue with onboard AI. Adobe launched shopping-optimization features so AI agents can search, compare, and pay more reliably.",
+  "commentEn": "Compute is shifting from sheer scale to efficiency, orbit, and workflow: matrix-free inference puts models on-device, satellites move compute into space, and Adobe plugs agents into shopping. For SMEs, the real barrier is not buying GPUs but finding use cases that cut cost and actually ship."
+},
+{
   "date": "2026-12-20",
   "title": "AI新闻 | 华尔街激辩4.5万亿蒸发 + GPT-6.3听声修车 + Anthropic开源Rattle语言",
   "summary": "华尔街将铭记2026年，因为这一年人工智能（AI）交易热潮出现了裂痕，至少暂时如此。 从对数万亿美元支出的担忧，到对建设数据中心的顾虑，再到英伟达的混乱...；12 月 19 日消息，万万没想到，程序员还没来得及转行学汽修，AI 已经先学会了。爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给；Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。",
@@ -78,7 +139,7 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "categoryEn": "AI Applications",
       "url": "https://www.oschina.net/news/504404",
       "titleEn": "zblogMCP Service Manager Lets AI Clients Read and Write Your Blog",
-      "summaryEn": "Developer @玄火 built zblogMCP Service Manager on the Model Context Protocol, letting MCP-enabled AI clients read and write posts, categories, tags, media and comments within an API key's authorization scope. It requires Z-BlogPHP 1.7.0 Tenet or later."
+      "summaryEn": "A developer built zblogMCP Service Manager on the Model Context Protocol, letting MCP-enabled AI clients read and write posts, categories, tags, media and comments within an API key's authorization scope. It requires Z-BlogPHP 1.7.0 Tenet or later."
     }
   ],
   "comment": "AI正从单点突破走向系统博弈：资本退潮、能力下沉到汽修、工具链开源，三条线共同指向落地成本与可靠性成为下一阶段胜负手。",
