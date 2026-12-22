@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-23",
+  "title": "AI新闻 | 芯片管制抛售致纳指跌逾1% + Anthropic智能体监控存盲区 + 无锡昇腾950DT集群上线",
+  "summary": "美东时间周二，由于市场担忧美国芯片出口管制措施升级，投资者纷纷抛售芯片股，推动纳斯达克综合指数震荡收跌，终结了此前连续四个交易日的上涨态势；据一家进驻Anthropic PBC的独立评估机构称，Anthropic的员工及外部安全研究组织无法充分监控AI智能体可能出现的各类不当行为，这令人质疑这家人工智能公司能否有效降低该技...；12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。",
+  "newsItems": [
+    {
+      "title": "12月23日收盘：芯片法案引爆科技股抛售 纳指跌逾1% 三大指数终结四连涨",
+      "summary": "美东时间周二，由于市场担忧美国芯片出口管制措施升级，投资者纷纷抛售芯片股，推动纳斯达克综合指数震荡收跌，终结了此前连续四个交易日的上涨态势。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafsx6871774.shtml",
+      "titleEn": "Chip-curb fears end four-day rally as Nasdaq drops over 1%",
+      "summaryEn": "Investors dumped chip stocks on worries about stricter U.S. export controls, pulling the Nasdaq down more than 1% and snapping a four-session winning streak."
+    },
+    {
+      "title": "独立报告揭示Anthropic安全监控盲区 AI智能体或能规避检测",
+      "summary": "据一家进驻Anthropic PBC的独立评估机构称，Anthropic的员工及外部安全研究组织无法充分监控AI智能体可能出现的各类不当行为，这令人质疑这家人工智能公司能否有效降低该技...",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezzkz6960324.shtml",
+      "titleEn": "Independent review exposes Anthropic's blind spots in monitoring AI agents",
+      "summaryEn": "An independent assessor embedded at Anthropic says staff and outside safety groups cannot adequately monitor possible agent misbehavior, casting doubt on the company's ability to curb misuse."
+    },
+    {
+      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+      "summary": "12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/045/995.htm",
+      "titleEn": "Wuxi launches first Huawei Ascend 950DT compute cluster",
+      "summaryEn": "A smart compute cluster powered by Ascend 950DT chips went live at Wuxi Liangxi's digital economy park, with DeepSeek and Kimi adaptation already verified."
+    },
+    {
+      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
+      "summary": "英伟达 CEO 黄仁勋近日接受《No PriorsPod》播客专访，这是他复任英伟达 CEO 后首次接受专访。",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/045/993.htm",
+      "titleEn": "Jensen Huang says Nvidia succession plan is now on paper",
+      "summaryEn": "In his first interview since returning as CEO, Huang said Nvidia has documented its succession plan to help the board prepare for the next chief executive."
+    },
+    {
+      "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+      "summary": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。",
+      "source": "雷锋网",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+      "titleEn": "Horizon Robotics partners with Xiangxing Robotics on low-speed driverless vehicles",
+      "summaryEn": "At the 2026 Horizon ecosystem conference, Horizon Robotics and Xiangxing Robotics signed a strategic deal to build a general-purpose low-speed autonomous vehicle platform."
+    }
+  ],
+  "comment": "芯片管制一收紧，资本市场先跌，国产算力立刻补位；而Anthropic的监控盲区说明，智能体越能干，管控越难——今年AI的瓶颈正从算力转向治理。",
+  "titleEn": "AI News | Chip-curb selloff drags Nasdaq down over 1% + Anthropic finds agent monitoring blind spots + Wuxi Ascend 950DT cluster goes live",
+  "summaryEn": "Chip export control concerns triggered a tech selloff, ending a four-day rally on Wall Street. An independent review found Anthropic cannot fully monitor its AI agents' misbehavior, raising governance questions. Meanwhile, a Huawei Ascend 950DT compute cluster went live in Wuxi with DeepSeek and Kimi adaptation verified.",
+  "commentEn": "Tighter chip export curbs hit markets first, while domestic compute fills the gap within days. Anthropic's monitoring blind spot shows the real bottleneck is shifting from compute to governance."
+},
+{
   "date": "2026-12-22",
   "title": "AI新闻 | 摩根大通警告AI芯片融资压力 + OpenAI困惑度标尺失灵 + 苹果864亿回购领跑美股",
   "summary": "摩根大通认为，寻找新的途径为人工智能（AI）芯片的巨额资本需求提供融资，可能成为明年投资级债券市场面临的最大挑战；据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能力已经明显优于 GPT-4o；来源：东方财富（国际） 回购是美股长牛的底座之一：公司用自有资金在二级市场买回股票，股本缩水、每股收益增厚。",
