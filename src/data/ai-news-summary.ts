@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-22",
+  "title": "AI新闻 | 摩根大通警告AI芯片融资压力 + OpenAI困惑度标尺失灵 + 苹果864亿回购领跑美股",
+  "summary": "摩根大通认为，寻找新的途径为人工智能（AI）芯片的巨额资本需求提供融资，可能成为明年投资级债券市场面临的最大挑战；据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能力已经明显优于 GPT-4o；来源：东方财富（国际） 回购是美股长牛的底座之一：公司用自有资金在二级市场买回股票，股本缩水、每股收益增厚。",
+  "newsItems": [
+    {
+      "title": "摩根大通称AI芯片融资或为2027年投资级债券市场最大挑战",
+      "summary": "摩根大通认为，寻找新的途径为人工智能（AI）芯片的巨额资本需求提供融资，可能成为明年投资级债券市场面临的最大挑战。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyauh1017636.shtml",
+      "titleEn": "JPMorgan: AI chip financing may be 2027's biggest investment-grade bond challenge",
+      "summaryEn": "JPMorgan argues that finding new ways to fund the massive capital demands of AI chips could become the single largest challenge facing the investment-grade bond market in 2027."
+    },
+    {
+      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+      "summary": "据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能力已经明显优于 GPT-4o。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/045/437.htm",
+      "titleEn": "OpenAI floats 'perplexity' as an AI speed limit—but GPT-4o and o1 score the same",
+      "summaryEn": "TechCrunch reports that when OpenAI launched o1 in 2024, its ability to solve complex math and coding problems was already clearly ahead of GPT-4o, yet a perplexity-based gauge rates them identically."
+    },
+    {
+      "title": "2026美股回购大盘点：苹果864亿排第一、英伟达650亿第二，银行与能源巨头接棒加码",
+      "summary": "来源：东方财富（国际） 回购是美股长牛的底座之一：公司用自有资金在二级市场买回股票，股本缩水、每股收益增厚。",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-22/doc-inkeyaua8383507.shtml",
+      "titleEn": "2026 US buybacks: Apple $86.4B first, Nvidia $65B second, banks and energy join",
+      "summaryEn": "Buybacks remain a foundation of the long US equity rally: companies repurchase shares with their own cash, shrinking share counts and lifting earnings per share. Apple leads 2026 at $86.4 billion, with Nvidia second at $65 billion and banks and energy giants adding to the total."
+    },
+    {
+      "title": "Meta 推出 Muse Network，智能体能帮你和朋友约饭",
+      "summary": "当地时间周一，Meta 正式推出了 Muse Network，允许用户的个人 AI 智能体与朋友的 Muse 直接沟通，帮双方找到都有空的时间一起吃晚饭。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/045/435.htm",
+      "titleEn": "Meta launches Muse Network so agents can book dinner with friends",
+      "summaryEn": "Meta officially launched Muse Network on Monday, letting a user's personal AI agent talk directly to friends' Muse agents to find a time that works for everyone to grab dinner."
+    },
+    {
+      "title": "cc4g v0.4.0 发布，Web图形化AI工作台",
+      "summary": "cc4g v0.4.0 更新说明 cc4g是一个图形化工作台，本身不提供AI模型服务——AI能力来自Claude Code / Codex / OpenCode 这些AI编程引擎，需要你已有的账号或 第三方模型供应商。",
+      "source": "开源中国",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.oschina.net/news/504440",
+      "titleEn": "cc4g v0.4.0 released: a graphical web AI workbench",
+      "summaryEn": "cc4g is a graphical workbench that supplies no models of its own—AI capability comes from coding engines such as Claude Code, Codex and OpenCode, requiring your existing account or a third-party model provider."
+    }
+  ],
+  "comment": "钱正在成为AI真正的瓶颈：摩根大通担心芯片融资、苹果和英伟达靠回购托住股价，而OpenAI连衡量模型进步的标尺都还没定下来；Meta让智能体替人约饭，落地场景已跑在标准之前。",
+  "titleEn": "AI News | JPMorgan Flags AI Chip Financing + OpenAI's Perplexity Yardstick Fails + Apple's $86.4B Buyback Leads",
+  "summaryEn": "JPMorgan says financing the enormous capital needs of AI chips could be the biggest challenge for the investment-grade bond market next year. OpenAI's proposed 'perplexity' gauge for pacing AI progress gives GPT-4o and o1 the same score, even though o1 clearly outperforms on hard math and coding. Meanwhile, 2026 US buybacks are led by Apple at $86.4 billion and Nvidia at $65 billion, with banks and energy majors stepping up.",
+  "commentEn": "Money, not model quality, is becoming AI's binding constraint: JPMorgan frets over chip financing, Apple and Nvidia lean on buybacks, and OpenAI still lacks a yardstick for progress—while Meta ships agent-to-agent dinner scheduling ahead of any standard."
+},
+{
   "date": "2026-12-21",
   "title": "AI新闻 | 无矩阵乘法推理降耗96% + 雄安一号卫星在轨验证智算载荷 + Adobe助智能体购物",
   "summary": "尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心。不过，加州大学圣克鲁兹分校的工程师正在研发一项降低 AI 推理能耗的新技术，有望让智能手机、可；鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 ——“雄安一号”（鸿鹄 03 星）圆满完成“天基智算载荷 1.0”在轨测试；智谱（02513）公布，于2026年12月18日，公司根据2026年度股份激励计划授予涉及合共约84.1万股H股的奖励，惟须待激励对象接纳后方可作实。",
