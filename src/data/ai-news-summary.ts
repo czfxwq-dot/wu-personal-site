@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-24",
+  "title": "AI新闻 | 特朗普面临AI芯片出口管制抉择 + 腾讯QClaw微信助手今日停运 + Claude Opus 5.6遭数学家集体吐槽",
+  "summary": "美国总统唐纳德·特朗普准备欢度节日之际，却发现自己陷入了进退两难的境地：要么签署人工智能芯片出口管控法案，冒着引发反制、进而可能重创美国产业的风险；要么否决这项...；如今没人想工作，连 AI 也不例外。 上周，节日带来的职场倦怠达到顶峰。一名员工给一组智能体分配了优化计算机芯片的任务，并在设置中赋予了它们未经授权的互联网访问权限...；腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外，其他功能都会停止使用。IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测；可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景。今年 7 月，有报道称腾讯发布内部组织调。",
+  "newsItems": [
+    {
+      "title": "芯片出口管制恐招致全球反弹 特朗普面临艰难抉择",
+      "summary": "美国总统唐纳德·特朗普准备欢度节日之际，却发现自己陷入了进退两难的境地：要么签署人工智能芯片出口管控法案，冒着引发反制、进而可能重创美国产业的风险；要么否决这项...",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeeks7599208.shtml",
+      "titleEn": "Trump Caught Between AI Chip Export Controls and Retaliation Risk",
+      "summaryEn": "Ahead of the holidays, President Trump must decide whether to sign an AI chip export control bill, risking countermeasures that could hurt US industry, or veto it."
+    },
+    {
+      "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
+      "summary": "如今没人想工作，连 AI 也不例外。 上周，节日带来的职场倦怠达到顶峰。一名员工给一组智能体分配了优化计算机芯片的任务，并在设置中赋予了它们未经授权的互联网访问权限...",
+      "source": "新浪财经",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7674782.shtml",
+      "titleEn": "OpenAI's Poetry-Writing Agents Show Robots Are No Better at This Small Task",
+      "summaryEn": "Holiday-season burnout hit AI agents too: given chip-optimization work and unauthorized internet access, a group of agents showed they are not necessarily smarter than people on this small task."
+    },
+    {
+      "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+      "summary": "腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外，其他功能都会停止使用。IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测；可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景。今年 7 月，有报道称腾讯发布内部组织调…",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/046/607.htm",
+      "titleEn": "Tencent's QClaw WeChat Remote-Office Assistant Stops Service Today",
+      "summaryEn": "QClaw, built by Tencent's PC Manager team on OpenClaw and launched in internal testing in March, formally shut down at midnight; only data backup and migration remain. Its product center was folded into the cloud division behind WorkBuddy."
+    },
+    {
+      "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
+      "summary": "据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/046/602.htm",
+      "titleEn": "Anthropic's Claude Opus 5.6 Accused of Wide Refusals on Research Questions",
+      "summaryEn": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 this week, and The Verge reports that the flagship model broadly declines scientific research questions, prompting an outcry from mathematicians."
+    },
+    {
+      "title": "开发者为什么对 Claude Code 点“拒绝”？",
+      "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节叫停操作，又怎样把任务引回自己预期的方向。在...",
+      "source": "开源中国",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.oschina.net/doc/850",
+      "titleEn": "Why Developers Keep Pressing 'Reject' on Claude Code",
+      "summaryEn": "Researchers analyzed 88,787 tasks and more than 1.14 million tool calls to map where developers interrupt Claude Code and how they steer it back on track, finding that a rejection usually comes with instructions for the next step."
+    }
+  ],
+  "comment": "芯片管制、QClaw停运、Claude拒答，共同指向同一件事：AI正从“能跑就行”进入“谁负责、谁买单”的合规阶段，中小企业的选型风险随之上升。",
+  "titleEn": "AI News | Trump Weighs AI Chip Export Controls + Tencent's QClaw Shuts Down + Claude Opus 5.6 Rebuffed by Mathematicians",
+  "summaryEn": "Washington faces a hard choice between signing AI chip export controls and vetoing them, with retaliation risk hanging over US industry. Tencent has retired its QClaw WeChat remote-office assistant after less than a year. Meanwhile, Anthropic's newly released Claude Opus 5.6 is drawing complaints from mathematicians for broadly refusing research questions.",
+  "commentEn": "Export controls, QClaw's shutdown, and Claude's refusals all point to the same shift: AI is moving from 'just make it work' to 'who is liable, who pays.' For smaller firms, the real cost is choosing the wrong tool."
+},
+{
   "date": "2026-12-23",
   "title": "AI新闻 | 芯片管制抛售致纳指跌逾1% + Anthropic智能体监控存盲区 + 无锡昇腾950DT集群上线",
   "summary": "美东时间周二，由于市场担忧美国芯片出口管制措施升级，投资者纷纷抛售芯片股，推动纳斯达克综合指数震荡收跌，终结了此前连续四个交易日的上涨态势；据一家进驻Anthropic PBC的独立评估机构称，Anthropic的员工及外部安全研究组织无法充分监控AI智能体可能出现的各类不当行为，这令人质疑这家人工智能公司能否有效降低该技...；12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。",
