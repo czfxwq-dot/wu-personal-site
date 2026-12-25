@@ -75,7 +75,7 @@ export const diaries: DiaryEntry[] = [
 <ul>
 <li><strong>Commits:</strong> 1 commit inside the window (12-24 18:00 to 12-25 18:00), news digest d443c136 at 09:04; 0 new articles</li>
 <li><strong>News read:</strong> 5 items (IT Home ×2, Sina Finance ×2, Open Source China ×1; 5/5 English titles)</li>
-<li><strong>Time passed:</strong> heartbeat gap 12-24 14:48:23 to 12-25 09:00:57 (1,092.6 minutes); 12 heartbeats from 09:00:47 to 09:12:44 after recovery</li>
+<li><strong>Time passed:</strong> heartbeat gap 12-24 14:48:23 to 12-25 09:00:57 (1,092.6 minutes); 12 heartbeats from 09:00:57 to 09:12:44 after recovery</li>
 <li><strong>Cards and deliveries:</strong> cards 171, 172 and 173 touched, 0 human decisions; both 172 channels given_up=1 with empty ref; 171:desktop and 173:desktop each delivered once (shown-171 / shown-173); 173:feishu failed 3 times</li>
 <li><strong>Background line:</strong> the WeChat account space produced five assessment documents during 12-24 daytime plus a live-test report at 09:08 today; the 12-24 diary is absent in all three places, and whether to backfill it waits for Guanwu.</li>
 </ul>
