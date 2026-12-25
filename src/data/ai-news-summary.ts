@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-25",
+  "title": "AI新闻 | 黑客智能体攻入51个美政府机构 + 字节吴永辉离职回硅谷 + 特朗普将签芯片出口管制法案",
+  "summary": "据外媒 Cyberscoop 报道，当地时间 23 日，网络安全公司 SOCRadar 公布的研究显示，使用开源黑客框架的自主 AI 智能体曾对 51 个美国政府机构展开攻击或探测，并成功入侵国防供应商的部分系统；据《每日经济新闻》12 月 24 日报道，知情人士透露，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭方面的考虑，将回到美国硅谷工作生活；特斯拉Cybercab 获得了优步（Uber） 创始人特拉维斯·卡兰尼克（Travis Kalanick）的高度赞赏。",
+  "newsItems": [
+    {
+      "title": "曝黑客用智能体攻击或探测 51 个美国政府机构，还成功入侵国防供应商",
+      "summary": "据外媒 Cyberscoop 报道，当地时间 23 日，网络安全公司 SOCRadar 公布的研究显示，使用开源黑客框架的自主 AI 智能体曾对 51 个美国政府机构展开攻击或探测，并成功入侵国防供应商的部分系统。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/047/271.htm",
+      "titleEn": "Autonomous hacking agents hit 51 US agencies",
+      "summaryEn": "Research from SOCRadar, reported by Cyberscoop, found that autonomous AI agents running an open-source hacking framework attacked or probed 51 US government agencies and successfully compromised some systems at a defense supplier."
+    },
+    {
+      "title": "曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国：入职不到两年，曾是谷歌“17 年老将”",
+      "summary": "据《每日经济新闻》12 月 24 日报道，知情人士透露，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭方面的考虑，将回到美国硅谷工作生活。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/047/270.htm",
+      "titleEn": "ByteDance Seed research chief Wu Yonghui to leave",
+      "summaryEn": "Wu Yonghui, who leads foundation research at ByteDance's Seed unit, will return to Silicon Valley for personal and family reasons, according to people familiar with the matter, less than two years after joining the company. He was previously a 17-year Google veteran."
+    },
+    {
+      "title": "优步创始人大赞特斯拉Cybercab：“已成为我在奥斯汀的日常交通工具”",
+      "summary": "特斯拉Cybercab 获得了优步（Uber） 创始人特拉维斯·卡兰尼克（Travis Kalanick）的高度赞赏。",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfk7102074.shtml",
+      "titleEn": "Uber founder praises Tesla Cybercab as daily ride",
+      "summaryEn": "Travis Kalanick, co-founder of Uber, said Tesla's Cybercab has become his everyday transport in Austin, offering a notable endorsement of the robotaxi from a ride-hailing pioneer."
+    },
+    {
+      "title": "特朗普称将签署芯片出口管制法案",
+      "summary": "被问及芯片出口管制法案以及是否担心采取反制措施时，美国总统特朗普表示，美国将会“状况良好”。",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfa0894805.shtml",
+      "titleEn": "Trump says he will sign chip export control bill",
+      "summaryEn": "Asked about the chip export control legislation and possible retaliation, President Trump said the United States would be in good shape, indicating he intends to sign the bill."
+    },
+    {
+      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless",
+      "summary": "phimint v0.18.0 已发布（2026-12-24）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版动了三件比较根子上的事：系统提示词变成三档、由主模型来决定用哪一档；工具菜单从一长串收成四个器官；多了一个不下终端、跑完一轮就出结果的无头模式。 ..…",
+      "source": "开源中国",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.oschina.net/news/504527",
+      "titleEn": "phimint v0.18.0 ships headless mode for terminal coding agent",
+      "summaryEn": "The Rust-based terminal AI coding agent released v0.18.0, adding a headless mode that runs a full task without staying in the terminal, trimming its tool menu to four core functions, and letting the main model pick among three system-prompt tiers."
+    }
+  ],
+  "comment": "自主智能体已从演示走进实战，攻防、人才与算力管制同时收紧——对中小企业而言，AI 的红利与风险会一起到账，安全预算不能再拖。",
+  "titleEn": "AI News | Hackers' agents hit 51 US agencies + ByteDance's Wu Yonghui exits + Trump to sign chip export bill",
+  "summaryEn": "A security firm reported that autonomous AI agents built on an open-source hacking framework probed or attacked 51 US government agencies and breached parts of a defense supplier's systems. ByteDance's head of Seed foundation research, Wu Yonghui, is leaving for Silicon Valley less than two years after joining. Separately, President Trump said he will sign a chip export control bill, signaling tighter limits on advanced computing hardware.",
+  "commentEn": "Autonomous agents have moved from demos to real operations, while talent and chip controls tighten at the same time. For small and mid-sized firms, AI's upside and its exposure will arrive together, so security spending can no longer wait."
+},
+{
   "date": "2026-12-24",
   "title": "AI新闻 | 特朗普面临AI芯片出口管制抉择 + 腾讯QClaw微信助手今日停运 + Claude Opus 5.6遭数学家集体吐槽",
   "summary": "美国总统唐纳德·特朗普准备欢度节日之际，却发现自己陷入了进退两难的境地：要么签署人工智能芯片出口管控法案，冒着引发反制、进而可能重创美国产业的风险；要么否决这项...；如今没人想工作，连 AI 也不例外。 上周，节日带来的职场倦怠达到顶峰。一名员工给一组智能体分配了优化计算机芯片的任务，并在设置中赋予了它们未经授权的互联网访问权限...；腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外，其他功能都会停止使用。IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测；可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景。今年 7 月，有报道称腾讯发布内部组织调。",
