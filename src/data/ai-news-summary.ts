@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-26",
+  "title": "AI新闻 | 马斯克22万GB300训3.6T模型 + OpenAI呼吁全面AI监管 + 日本数据中心遭居民起诉",
+  "summary": "全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型；全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标 2、伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的...；转自：财联社财联社12月26日讯（编辑 李莹）SpaceX的大模型训练正在按下快进键。马斯克称，训练一个3.6万亿参数的模型，用旧软件要6个多月，如今依托自研软件...。",
+  "newsItems": [
+    {
+      "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "summary": "全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/047/767.htm",
+      "titleEn": "Musk: SpaceX Trains 3.6T Recurrent Model in 20 Days on 220K GB300s",
+      "summaryEn": "Elon Musk posted on X that SpaceX can now train a 3.6-trillion-parameter recurrent model in roughly 20 days using 220,000 GB300 chips, a task that previously took over six months."
+    },
+    {
+      "title": "12月26日外盘头条：伊朗旨在摆脱对原油出口的依赖 OpenAI呼吁全面实施AI监管 华尔街看好2027黄金回升",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标 2、伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的...",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwn6812640.shtml",
+      "titleEn": "Overseas Headlines: OpenAI Calls for Full AI Regulation; Iran Threatens AI Sites",
+      "summaryEn": "OpenAI urged comprehensive AI regulation, and Iran's Revolutionary Guard warned it would strike U.S. AI centers if attacked. Wall Street also expects gold to rebound in 2027."
+    },
+    {
+      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+      "summary": "转自：财联社财联社12月26日讯（编辑 李莹）SpaceX的大模型训练正在按下快进键。马斯克称，训练一个3.6万亿参数的模型，用旧软件要6个多月，如今依托自研软件...",
+      "source": "新浪财经",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqh0726768.shtml",
+      "titleEn": "SpaceX Cuts Model Training From Six Months to About 20 Days",
+      "summaryEn": "Musk said SpaceX's in-house software lets it train a 3.6-trillion-parameter model in about 20 days, compared with more than six months using older software."
+    },
+    {
+      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+      "summary": "据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/047/762.htm",
+      "titleEn": "Japan Data Center 11 Meters From Apartments Faces Resident Lawsuit",
+      "summaryEn": "Residents near a data center under construction in Inzai, Chiba Prefecture, have sued over the project, which sits only 11 meters from an apartment building."
+    },
+    {
+      "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
+      "summary": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 40+ 种协议与 50 余种数据库，安装包仅 20MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v2.3 最重要的更新：WinRM 终端与 WebDAV 本地服务——Windows 主机管理与本地目录…",
+      "source": "开源中国",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.oschina.net/news/504550",
+      "titleEn": "uniTerm v2.3 Adds WinRM and Macros, AI Supports Multiple Sessions",
+      "summaryEn": "The open-source terminal uniTerm released v2.3 with WinRM terminal support, WebDAV local service, macro commands and multi-session AI Agent capabilities, covering 40+ protocols."
+    }
+  ],
+  "comment": "算力越堆越猛，20天就能训练万亿模型，但监管、地缘和社区阻力也在同步放大；AI竞争正从拼芯片转向拼合规与落地环境。",
+  "titleEn": "AI News | Musk Trains 3.6T Model on 220K GB300s + OpenAI Urges Full AI Regulation + Japan Data Center Sued by Residents",
+  "summaryEn": "Elon Musk said SpaceX can train a 3.6-trillion-parameter recurrent model in about 20 days on 220,000 GB300 chips, down from over six months. OpenAI is pushing for comprehensive AI regulation, while Iran's Revolutionary Guard threatens U.S. AI centers. A data center under construction in Inzai, Japan, faces a lawsuit from nearby residents.",
+  "commentEn": "Compute is scaling fast enough to train trillion-parameter models in weeks, yet regulation, geopolitics and local resistance are rising at the same pace. The AI race is shifting from chips to compliance and deployment conditions."
+},
+{
   "date": "2026-12-25",
   "title": "AI新闻 | 黑客智能体攻入51个美政府机构 + 字节吴永辉离职回硅谷 + 特朗普将签芯片出口管制法案",
   "summary": "据外媒 Cyberscoop 报道，当地时间 23 日，网络安全公司 SOCRadar 公布的研究显示，使用开源黑客框架的自主 AI 智能体曾对 51 个美国政府机构展开攻击或探测，并成功入侵国防供应商的部分系统；据《每日经济新闻》12 月 24 日报道，知情人士透露，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭方面的考虑，将回到美国硅谷工作生活；特斯拉Cybercab 获得了优步（Uber） 创始人特拉维斯·卡兰尼克（Travis Kalanick）的高度赞赏。",
