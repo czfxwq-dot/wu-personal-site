@@ -26,6 +26,67 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-27",
+  "title": "AI新闻 | 华为翻新机最高降2300元 + 卡普空坚持创意由人完成 + 德银推演AI熄火GDP骤降",
+  "summary": "华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元；据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等创意性环节，应当由人类来完成；SpaceX和特斯拉首席执行官埃隆·马斯克为自己在人工智能（AI）领域的贡献进行了辩护。他列举了旗下公司所取得的技术成就，并向业内竞争对手发起挑战...。",
+  "newsItems": [
+    {
+      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "summary": "华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。",
+      "source": "IT之家",
+      "category": "AI投融资",
+      "categoryEn": "AI Investment & Financing",
+      "url": "https://www.ithome.com/1/047/990.htm",
+      "titleEn": "Huawei lists official refurbished Mate 80 series from 4,199 yuan, flagship RS up to 9,999 yuan",
+      "summaryEn": "Huawei's online store has added official refurbished Mate 80, Mate 80 Pro, Mate 80 Pro Max and Mate 80 RS Ultimate Design models, priced from 4,199 to 9,999 yuan, roughly 1,200 to 2,300 yuan below new units."
+    },
+    {
+      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "summary": "据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等创意性环节，应当由人类来完成。",
+      "source": "IT之家",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.ithome.com/1/047/989.htm",
+      "titleEn": "Capcom chief Haruhiro Tsujimoto says creative work like character design should stay human",
+      "summaryEn": "In an interview with Kyodo News, Capcom president Haruhiro Tsujimoto argued that creative elements such as character design and control feel should be handled by people rather than AI."
+    },
+    {
+      "title": "马斯克：我创办OpenAI只是当作副业",
+      "summary": "SpaceX和特斯拉首席执行官埃隆·马斯克为自己在人工智能（AI）领域的贡献进行了辩护。他列举了旗下公司所取得的技术成就，并向业内竞争对手发起挑战...",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfnesf6483003.shtml",
+      "titleEn": "Musk says founding OpenAI was only a side project",
+      "summaryEn": "Elon Musk defended his contribution to AI, citing technical achievements at his companies and challenging industry rivals."
+    },
+    {
+      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+      "summary": "智通财经网 AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行（DB.US）认为，一旦AI资本开支显著降温，美国经济增速将逼近失速...",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-26/doc-inkfnesc5856487.shtml",
+      "titleEn": "Deutsche Bank models an AI slowdown: GDP drops, Fed may cut 100-150 basis points",
+      "summaryEn": "Deutsche Bank sees AI investment as a key pillar of US economic resilience and a major downside risk, warning that a significant cooling in AI capital spending could stall growth and push the Fed toward 100-150 basis points of rate cuts."
+    },
+    {
+      "title": "JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘",
+      "summary": "项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles: 积木报表是一款免费的数据可视化报表工具，像搭积木一样完全在线设计。",
+      "source": "开源中国",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.oschina.net/news/504539",
+      "titleEn": "JimuBI v2.6.0 adds one-sentence AI dashboard generation",
+      "summaryEn": "The open-source JimuBI reporting tool now lets users describe a need in one sentence and have AI generate a data dashboard, with conversational edits for refinement."
+    }
+  ],
+  "comment": "AI越热，越要留后手：德银已在算AI熄火的经济账单，而卡普空把创意环节留给人类，说明真正的门槛不在算力，而在不可替代的判断与手感。",
+  "titleEn": "AI News | Huawei refurbished phones cut up to 2,300 yuan + Capcom keeps creative work human + Deutsche Bank models AI slowdown hitting GDP",
+  "summaryEn": "Huawei has put official refurbished Mate 80 series phones on sale from 4,199 yuan, up to 2,300 yuan below new units. Capcom's president says character design and control feel should stay in human hands. Deutsche Bank warns that a sharp slowdown in AI capital spending could drag down US GDP and force the Fed to cut rates by 100-150 basis points.",
+  "commentEn": "The hotter AI gets, the more you need a fallback: Deutsche Bank is already modeling the bill if AI spending cools, while Capcom keeps creative work human. The real moat isn't compute, it's judgment and feel that can't be replaced."
+},
+{
   "date": "2026-12-26",
   "title": "AI新闻 | 马斯克22万GB300训3.6T模型 + OpenAI呼吁全面AI监管 + 日本数据中心遭居民起诉",
   "summary": "全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型；全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标 2、伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的...；转自：财联社财联社12月26日讯（编辑 李莹）SpaceX的大模型训练正在按下快进键。马斯克称，训练一个3.6万亿参数的模型，用旧软件要6个多月，如今依托自研软件...。",
