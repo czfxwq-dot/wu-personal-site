@@ -26,6 +26,54 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-28",
+  "title": "AI新闻 | 谷歌限制Gemini协助破解加密 + 法国Mistral AI在11月遭遇网络攻击 + XXL-AI v2.1.1 发布",
+  "summary": "谷歌DeepMind周日表示，已经为最新Gemini模型Carbon和Neon上线防护机制，防止用户利用它们破解主流加密软件；法国人工智能初创企业Mistral AI在11月发生一起安全事件，部分沙箱环境受到影响。 公司表示，这起发生在11月3日至4日的事件在数小时内得到控制...；Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-desk 多轮对话历史上下文丢失问题，并修正错误提示重复包装与中止轮次状态误置的问题。",
+  "newsItems": [
+    {
+      "title": "谷歌限制Gemini协助破解加密",
+      "summary": "谷歌DeepMind周日表示，已经为最新Gemini模型Carbon和Neon上线防护机制，防止用户利用它们破解主流加密软件。",
+      "source": "新浪财经",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrrkt0310801.shtml"
+    },
+    {
+      "title": "法国Mistral AI在11月遭遇网络攻击",
+      "summary": "法国人工智能初创企业Mistral AI在11月发生一起安全事件，部分沙箱环境受到影响。 公司表示，这起发生在11月3日至4日的事件在数小时内得到控制...",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrmat5421528.shtml"
+    },
+    {
+      "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-desk 多轮对话历史上下文丢失问题，并修正错误提示重复包装与中止轮次状态误置的问题…",
+      "source": "开源中国",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.oschina.net/news/504566"
+    },
+    {
+      "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+      "summary": "据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/048/264.htm"
+    },
+    {
+      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+      "summary": "现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/048/262.htm"
+    }
+  ],
+  "comment": "今天 5 条，方向：大模型、AI安全、AI应用；头条是谷歌限制Gemini协助破解加密。"
+},
+{
   "date": "2026-12-27",
   "title": "AI新闻 | 华为翻新机最高降2300元 + 卡普空坚持创意由人完成 + 德银推演AI熄火GDP骤降",
   "summary": "华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元；据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等创意性环节，应当由人类来完成；SpaceX和特斯拉首席执行官埃隆·马斯克为自己在人工智能（AI）领域的贡献进行了辩护。他列举了旗下公司所取得的技术成就，并向业内竞争对手发起挑战...。",
