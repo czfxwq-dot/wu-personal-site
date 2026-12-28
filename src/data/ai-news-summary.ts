@@ -26,6 +26,54 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-29",
+  "title": "AI新闻 | 12月29日收盘 + 2027年，我们将成为“机器人老板” + LG Innotek 将在 CES 2027 展…",
+  "summary": "美东时间周一，美股在2026年最后一个交易周的首个交易日承压收跌。 美国对古巴发动军事打击引发地缘风险升温，叠加总统特朗普表示将允许AI芯片出口管制法案在未经签署的情...；随着智能体技术不断进步，企业为自主助手增加更多能力，2027 年正越来越像我们成为 “机器人老板” 的一年；据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。",
+  "newsItems": [
+    {
+      "title": "12月29日收盘：美股三大指数小幅收跌 芯片管制与地缘风险交织",
+      "summary": "美东时间周一，美股在2026年最后一个交易周的首个交易日承压收跌。 美国对古巴发动军事打击引发地缘风险升温，叠加总统特朗普表示将允许AI芯片出口管制法案在未经签署的情...",
+      "source": "新浪财经",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuiu5797434.shtml"
+    },
+    {
+      "title": "2027年，我们将成为“机器人老板”",
+      "summary": "随着智能体技术不断进步，企业为自主助手增加更多能力，2027 年正越来越像我们成为 “机器人老板” 的一年。",
+      "source": "新浪财经",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftitx0107142.shtml"
+    },
+    {
+      "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+      "summary": "据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。",
+      "source": "IT之家",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.ithome.com/1/048/808.htm"
+    },
+    {
+      "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+      "summary": "腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。",
+      "source": "IT之家",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.ithome.com/1/048/787.htm"
+    },
+    {
+      "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
+      "summary": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code。",
+      "source": "开源中国",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.oschina.net/news/504599"
+    }
+  ],
+  "comment": "今天 5 条，方向：AI芯片、机器人、大模型；头条是12月29日收盘。"
+},
+{
   "date": "2026-12-28",
   "title": "AI新闻 | 谷歌限制Gemini协助破解加密 + 法国Mistral AI在11月遭遇网络攻击 + XXL-AI v2.1.1 发布",
   "titleEn": "AI News | Google Restricts Gemini on Encryption Cracking + Mistral AI November Cyberattack + XXL-AI v2.1.1 Released",
