@@ -28,7 +28,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
   "date": "2026-12-28",
   "title": "AI新闻 | 谷歌限制Gemini协助破解加密 + 法国Mistral AI在11月遭遇网络攻击 + XXL-AI v2.1.1 发布",
+  "titleEn": "AI News | Google Restricts Gemini on Encryption Cracking + Mistral AI November Cyberattack + XXL-AI v2.1.1 Released",
   "summary": "谷歌DeepMind周日表示，已经为最新Gemini模型Carbon和Neon上线防护机制，防止用户利用它们破解主流加密软件；法国人工智能初创企业Mistral AI在11月发生一起安全事件，部分沙箱环境受到影响。 公司表示，这起发生在11月3日至4日的事件在数小时内得到控制...；Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-desk 多轮对话历史上下文丢失问题，并修正错误提示重复包装与中止轮次状态误置的问题。",
+  "summaryEn": "Google DeepMind said it added safeguards to its latest Gemini models, Carbon and Neon, to prevent users from cracking mainstream encryption software. French startup Mistral AI disclosed a November security incident that affected part of its sandbox environment and was contained within hours. XXL-AI v2.1.1 switched client update detection to the GitHub Release Atom Feed and fixed multi-turn conversation history loss.",
   "newsItems": [
     {
       "title": "谷歌限制Gemini协助破解加密",
@@ -36,6 +38,8 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "大模型",
       "categoryEn": "Large Models",
+      "titleEn": "Google Restricts Gemini from Assisting with Encryption Cracking",
+      "summaryEn": "Google DeepMind said on Sunday that it has added safeguards to its latest Gemini models, Carbon and Neon, to stop users from using them to crack mainstream encryption software.",
       "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrrkt0310801.shtml"
     },
     {
@@ -44,6 +48,8 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI安全",
       "categoryEn": "AI Safety",
+      "titleEn": "French Startup Mistral AI Suffered a Cyberattack in November",
+      "summaryEn": "The French AI startup disclosed a security incident in November that affected part of its sandbox environment; the company says the breach, on November 3-4, was contained within hours.",
       "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrmat5421528.shtml"
     },
     {
@@ -52,6 +58,8 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "开源中国",
       "category": "AI应用",
       "categoryEn": "AI Applications",
+      "titleEn": "XXL-AI v2.1.1 Released for the AI Application Development Platform",
+      "summaryEn": "Release notes for the local Desk desktop client: update detection now uses the GitHub Release Atom Feed to avoid REST API rate limits, and multi-turn conversation history loss plus duplicated error messages and aborted-turn state bugs are fixed.",
       "url": "https://www.oschina.net/news/504566"
     },
     {
@@ -60,6 +68,8 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI安全",
       "categoryEn": "AI Safety",
+      "titleEn": "Did AI Intrusions Hit Bank-Enterprise Direct-Link Ports at Payment Firms? One Firm Confirms Recent Attacks",
+      "summaryEn": "Caixin reported that hackers using AI tools targeted settlement accounts on the bank-enterprise direct-link ports of more than 50 third-party payment institutions; in a few cases millions of yuan were siphoned off, with the latest wave on the night of December 24.",
       "url": "https://www.ithome.com/1/048/264.htm"
     },
     {
@@ -68,10 +78,13 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI安全",
       "categoryEn": "AI Safety",
+      "titleEn": "Google Adds Cryptanalysis Guardrails to Gemini: No Help Breaking Widely Used Encryption",
+      "summaryEn": "Modern cryptography underpins internet security, covering private communications, financial systems, software updates and cloud infrastructure.",
       "url": "https://www.ithome.com/1/048/262.htm"
     }
   ],
-  "comment": "今天 5 条，方向：大模型、AI安全、AI应用；头条是谷歌限制Gemini协助破解加密。"
+  "comment": "今天 5 条，方向：大模型、AI安全、AI应用；头条是谷歌限制Gemini协助破解加密。",
+  "commentEn": "Five items today: large models, AI safety and AI applications; the lead story is Google limiting Gemini assistance with encryption cracking."
 },
 {
   "date": "2026-12-27",
