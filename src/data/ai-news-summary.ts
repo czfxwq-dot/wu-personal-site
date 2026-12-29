@@ -26,6 +26,54 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-30",
+  "title": "AI新闻 | 12月30日外盘头条 + FBI正在调查谷歌遭受的网络攻击 + 华为 MatePad Pro 13.2 2023…",
+  "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立 2、美国众议院将就AI安全举行听证会...；一名黑客窃取了 Gemini 4 Carbon 模型的代码，该模型在网络安全、代码编写、科学推理领域能力突出；华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。",
+  "newsItems": [
+    {
+      "title": "12月30日外盘头条：美空袭古巴在联合国遭广泛批评 众议院将就AI举行听证会 谷歌称黑客窃取了两款Gemini代码",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立 2、美国众议院将就AI安全举行听证会...",
+      "source": "新浪财经",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqq9425376.shtml"
+    },
+    {
+      "title": "FBI正在调查谷歌遭受的网络攻击",
+      "summary": "一名黑客窃取了 Gemini 4 Carbon 模型的代码，该模型在网络安全、代码编写、科学推理领域能力突出。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvxhw0984277.shtml"
+    },
+    {
+      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+      "summary": "华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/049/437.htm"
+    },
+    {
+      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
+      "summary": "今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（本月初，该机全版本涨价 1000 元，起售价升至 11999 元）。",
+      "source": "IT之家",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "https://www.ithome.com/1/049/436.htm"
+    },
+    {
+      "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
+      "summary": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot。",
+      "source": "开源中国",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents"
+    }
+  ],
+  "comment": "今天 5 条，方向：大模型、AI安全、AI应用、AI工具；头条是12月30日外盘头条。"
+},
+{
   "date": "2026-12-29",
   "title": "AI新闻 | 12月29日收盘 + 2027年，我们将成为“机器人老板” + LG Innotek 将在 CES 2027 展…",
   "summary": "美东时间周一，美股在2026年最后一个交易周的首个交易日承压收跌。 美国对古巴发动军事打击引发地缘风险升温，叠加总统特朗普表示将允许AI芯片出口管制法案在未经签署的情...；随着智能体技术不断进步，企业为自主助手增加更多能力，2027 年正越来越像我们成为 “机器人老板” 的一年；据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。",
