@@ -36,7 +36,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI芯片",
       "categoryEn": "AI Chips",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuiu5797434.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuiu5797434.shtml",
+      "titleEn": "December 29 Market Close: US Indexes Edge Lower as Chip Controls and Geopolitical Risk Intersect",
+      "summaryEn": "US stocks fell on Monday in the first trading week of 2026's final stretch, pressured by heightened geopolitical risk and President Trump saying he would allow the AI chip export control bill to reach his desk without a signature."
     },
     {
       "title": "2027年，我们将成为“机器人老板”",
@@ -44,7 +46,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "机器人",
       "categoryEn": "Robotics",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftitx0107142.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftitx0107142.shtml",
+      "titleEn": "In 2027, We May All Become \"Robot Bosses\"",
+      "summaryEn": "As agentic technology improves and companies give autonomous assistants more responsibility, 2027 is increasingly shaping up as the year people manage fleets of AI helpers."
     },
     {
       "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
@@ -52,7 +56,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "机器人",
       "categoryEn": "Robotics",
-      "url": "https://www.ithome.com/1/048/808.htm"
+      "url": "https://www.ithome.com/1/048/808.htm",
+      "titleEn": "LG Innotek to Show About 40 Physical AI Products at CES 2027, Including Palm Cameras for Humanoid Robots",
+      "summaryEn": "Citing a December 28 PR Newswire release, LG Innotek CEO Moon Hyuksoo said the company will unveil multiple robotics and autonomous-driving solutions for the physical AI era at CES 2027."
     },
     {
       "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
@@ -60,7 +66,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "机器人",
       "categoryEn": "Robotics",
-      "url": "https://www.ithome.com/1/048/787.htm"
+      "url": "https://www.ithome.com/1/048/787.htm",
+      "titleEn": "Tencent Hunyuan Releases Hypa, a Physical-World Agent That Lets General AI Control Robots",
+      "summaryEn": "Tencent Hunyuan unveiled Hunyuan Physical Agent (Hypa), built on its Hy4 base model, to extend general-purpose agents from digital tasks into robot manipulation with a dedicated Hy4-Hypa model."
     },
     {
       "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
@@ -68,10 +76,15 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "开源中国",
       "category": "大模型",
       "categoryEn": "Large Models",
-      "url": "https://www.oschina.net/news/504599"
+      "url": "https://www.oschina.net/news/504599",
+      "titleEn": "Claude Code Lead Shares His Workflow: 95% to Projects, Approvals to Another Claude",
+      "summaryEn": "Boris Cherny, head of Claude Code, posted a thread describing how he delegates most of his work to Projects and hands approvals to a second Claude instance."
     }
   ],
-  "comment": "今天 5 条，方向：AI芯片、机器人、大模型；头条是12月29日收盘。"
+  "comment": "今天 5 条，方向：AI芯片、机器人、大模型；头条是12月29日收盘。",
+  "titleEn": "AI News | US Stocks Slip at December Close + 2027, the Year of the Robot Boss + LG Innotek Shows 40 Physical AI Products",
+  "summaryEn": "US equities ended the first trading week of 2026's final month lower as geopolitical risk and AI chip export controls weighed on sentiment. A commentary argued that 2027 may be the year executives become \"robot bosses\" as agents grow more capable, while LG Innotek said it will show roughly 40 physical AI products at CES 2027.",
+  "commentEn": "Five items today: AI chips, robotics and large models; the lead story is US stocks closing slightly lower on December 29."
 },
 {
   "date": "2026-12-28",
