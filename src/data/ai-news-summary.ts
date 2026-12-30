@@ -26,6 +26,54 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2026-12-31",
+  "title": "AI新闻 | 马斯克否认遭Anthropic切断模型访问权限 … + 马斯克：主动停用Anthropic模型 目前双方… + iPhone 上五分钟自制 App",
+  "summary": "马斯克反驳《纽约时报》有关SpaceX因不当使用Anthropic模型而被切断访问权限的报道，称SpaceX与Anthropic已解决了围绕模型访问权限的分歧；相关阅读：SpaceX据报秘密使用Anthropic模型训练Grok 访问权限已遭切断 针对《纽约时报》的报道，马斯克在X平台做出回应，称由于“受污染数据”存在争议...；一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。",
+  "newsItems": [
+    {
+      "title": "马斯克否认遭Anthropic切断模型访问权限 称争端已解决",
+      "summary": "马斯克反驳《纽约时报》有关SpaceX因不当使用Anthropic模型而被切断访问权限的报道，称SpaceX与Anthropic已解决了围绕模型访问权限的分歧。",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyhps4855359.shtml"
+    },
+    {
+      "title": "马斯克：主动停用Anthropic模型 目前双方争端已解决",
+      "summary": "相关阅读：SpaceX据报秘密使用Anthropic模型训练Grok 访问权限已遭切断 针对《纽约时报》的报道，马斯克在X平台做出回应，称由于“受污染数据”存在争议...",
+      "source": "新浪财经",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0593744.shtml"
+    },
+    {
+      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+      "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。",
+      "source": "极客公园",
+      "category": "AI应用",
+      "categoryEn": "AI Applications",
+      "url": "http://www.geekpark.net/news/376182"
+    },
+    {
+      "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+      "summary": "据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断，涉及数百名参与数据标注和模型训练的员工。",
+      "source": "IT之家",
+      "category": "AI产业",
+      "categoryEn": "AI Industry",
+      "url": "https://www.ithome.com/1/050/061.htm"
+    },
+    {
+      "title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
+      "summary": "Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/050/060.htm"
+    }
+  ],
+  "comment": "今天 5 条，方向：AI产业、AI应用、AI芯片；头条是马斯克否认遭Anthropic切断模型访问权限 称争端已解决。"
+},
+{
   "date": "2026-12-30",
   "title": "AI新闻 | 12月30日外盘头条 + FBI正在调查谷歌遭受的网络攻击 + 华为 MatePad Pro 13.2 2023…",
   "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立 2、美国众议院将就AI安全举行听证会...；一名黑客窃取了 Gemini 4 Carbon 模型的代码，该模型在网络安全、代码编写、科学推理领域能力突出；华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。",
