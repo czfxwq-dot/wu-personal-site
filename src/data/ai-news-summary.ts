@@ -29,6 +29,8 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
   "date": "2026-12-30",
   "title": "AI新闻 | 12月30日外盘头条 + FBI正在调查谷歌遭受的网络攻击 + 华为 MatePad Pro 13.2 2023…",
   "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立 2、美国众议院将就AI安全举行听证会...；一名黑客窃取了 Gemini 4 Carbon 模型的代码，该模型在网络安全、代码编写、科学推理领域能力突出；华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。",
+  "titleEn": "AI News | December 30 Global Market Headlines + FBI Investigates Cyberattack on Google + Huawei MatePad Pro 13.2 2023…",
+  "summaryEn": "Global financial press led with the US strike on Cuba drawing wide criticism at the UN and a House hearing on AI safety; a hacker stole code for Google's Gemini 4 Carbon model, described as strong in cybersecurity, coding, and scientific reasoning; and Huawei rolled out HarmonyOS 7.0.0.130 SP6 to older MatePad Pro 13.2 2023 tablets with an AI Quick Bar and cross-device note syncing.",
   "newsItems": [
     {
       "title": "12月30日外盘头条：美空袭古巴在联合国遭广泛批评 众议院将就AI举行听证会 谷歌称黑客窃取了两款Gemini代码",
@@ -36,7 +38,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "大模型",
       "categoryEn": "Large Models",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqq9425376.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwcqq9425376.shtml",
+      "titleEn": "December 30 Overseas Headlines: US Strike on Cuba Criticized at UN, House to Hold AI Hearing, Google Says Hackers Stole Two Gemini Models' Code",
+      "summaryEn": "Global financial media focused on the US airstrike on Cuba drawing broad criticism at the United Nations, an upcoming House hearing on AI safety, and Google saying hackers stole code from two Gemini models."
     },
     {
       "title": "FBI正在调查谷歌遭受的网络攻击",
@@ -44,7 +48,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI安全",
       "categoryEn": "AI Safety",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvxhw0984277.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvxhw0984277.shtml",
+      "titleEn": "FBI Investigates Cyberattack on Google",
+      "summaryEn": "A hacker stole code for the Gemini 4 Carbon model, which is described as standout in cybersecurity, code writing, and scientific reasoning."
     },
     {
       "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
@@ -52,7 +58,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI应用",
       "categoryEn": "AI Applications",
-      "url": "https://www.ithome.com/1/049/437.htm"
+      "url": "https://www.ithome.com/1/049/437.htm",
+      "titleEn": "Huawei MatePad Pro 13.2 2023 and Other Tablets Get HarmonyOS 7.0.0.130 Upgrade With AI Quick Bar",
+      "summaryEn": "Older Huawei MatePad Pro 13.2 2023 tablets are receiving HarmonyOS 7.0.0.130 SP6, bringing an AI Quick Bar plus cross-device Xiaoyi note syncing, note tape, file tags, and shift alarms."
     },
     {
       "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
@@ -60,7 +68,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI应用",
       "categoryEn": "AI Applications",
-      "url": "https://www.ithome.com/1/049/436.htm"
+      "url": "https://www.ithome.com/1/049/436.htm",
+      "titleEn": "No Snapdragon: Report Says Xiaomi's Mid-Foldable Is Its Top-Tier Line and Will Keep Using In-House Chips",
+      "summaryEn": "Xiaomi launched the Xiaomi 18 Fold in September with its self-developed flagship Xuanjie O3 chip starting at 10,999 yuan; across all variants prices rose 1,000 yuan earlier this month to a 11,999 yuan starting price."
     },
     {
       "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
@@ -68,10 +78,13 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "开源中国",
       "category": "AI工具",
       "categoryEn": "AI Tools",
-      "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents"
+      "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
+      "titleEn": "Microsoft Rewrites Windows 11 Built-In Gallery App With AI, Code Named 'VibePhotos'",
+      "summaryEn": "Windows engineers shared how they refactored the built-in Gallery app with AI, starting with Claude Code before switching to GitHub Copilot."
     }
   ],
-  "comment": "今天 5 条，方向：大模型、AI安全、AI应用、AI工具；头条是12月30日外盘头条。"
+  "comment": "今天 5 条，方向：大模型、AI安全、AI应用、AI工具；头条是12月30日外盘头条。",
+  "commentEn": "Five items today across large models, AI safety, AI applications, and AI tools; the lead story is the December 30 global market roundup."
 },
 {
   "date": "2026-12-29",
