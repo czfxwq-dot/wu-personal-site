@@ -26,6 +26,54 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2027-01-01",
+  "title": "AI新闻 | 美国联邦航空管理局达成协议 + Meta首席AI官就失言风波向员工致歉 + 华为昇腾 Atlas 650E 推理提速",
+  "summary": "根据协议，美国政府有权获得初创公司Air Space Intelligence至多10%的股份，该公司为空中交通管理工具的供应商；媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应...；华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。",
+  "newsItems": [
+    {
+      "title": "美国联邦航空管理局达成协议，拟入股人工智能技术承包商",
+      "summary": "根据协议，美国政府有权获得初创公司Air Space Intelligence至多10%的股份，该公司为空中交通管理工具的供应商。",
+      "source": "新浪财经",
+      "category": "AI工具",
+      "categoryEn": "AI Tools",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnw0704032.shtml"
+    },
+    {
+      "title": "Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”",
+      "summary": "媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应...",
+      "source": "新浪财经",
+      "category": "AI动态",
+      "categoryEn": "AI Updates",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml"
+    },
+    {
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "summary": "华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。",
+      "source": "IT之家",
+      "category": "大模型",
+      "categoryEn": "Large Models",
+      "url": "https://www.ithome.com/1/050/668.htm"
+    },
+    {
+      "title": "港大罗平：通用 AI 能当机器人的「大脑」，但谁来教它真正动手？｜GAIR 2026",
+      "summary": "真实接触数据，正在成为缩小仿真与现实差距的关键。 作者丨陈悦琳 编辑丨幸丽娟 如果没有一条真机训练数据，机器人能否学会在真实世界中完成复杂任务？这是香港大学教授罗平和他的团队一直在探索的问题。2026年12月18日至19日，由雷峰网、Al科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海举办。在19日“空间智能与多模态”分论坛上午场，论坛主席…",
+      "source": "雷锋网",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.leiphone.com/category/ai/zzUgi0oBSn4MavPO.html"
+    },
+    {
+      "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
+      "summary": "据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后，苹果 9,500 万美元（IT之家注：现汇率约合 6.34 亿元人民币） Siri 隐私和解案今天开始向符合条件的美国用户发放第二轮较小金额的和解金。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/050/664.htm"
+    }
+  ],
+  "comment": "今天 5 条，方向：AI工具、AI动态、大模型、机器人；头条是美国联邦航空管理局达成协议。"
+},
+{
   "date": "2026-12-31",
   "titleEn": "AI News | Musk Denies Anthropic Cut Off Model Access, Says Dispute Resolved + Musk: Voluntarily Paused Anthropic Models + Build an App on iPhone in Five Minutes",
   "summaryEn": "Musk pushed back on a New York Times report that SpaceX lost access to Anthropic models over improper use, saying the two sides resolved their disagreement; also covering OpenAI's vision of generating an app on iPhone from a single sentence.",
