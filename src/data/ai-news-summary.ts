@@ -27,6 +27,8 @@ export interface DailyNewsSummary {
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
   "date": "2026-12-31",
+  "titleEn": "AI News | Musk Denies Anthropic Cut Off Model Access, Says Dispute Resolved + Musk: Voluntarily Paused Anthropic Models + Build an App on iPhone in Five Minutes",
+  "summaryEn": "Musk pushed back on a New York Times report that SpaceX lost access to Anthropic models over improper use, saying the two sides resolved their disagreement; also covering OpenAI's vision of generating an app on iPhone from a single sentence.",
   "title": "AI新闻 | 马斯克否认遭Anthropic切断模型访问权限 … + 马斯克：主动停用Anthropic模型 目前双方… + iPhone 上五分钟自制 App",
   "summary": "马斯克反驳《纽约时报》有关SpaceX因不当使用Anthropic模型而被切断访问权限的报道，称SpaceX与Anthropic已解决了围绕模型访问权限的分歧；相关阅读：SpaceX据报秘密使用Anthropic模型训练Grok 访问权限已遭切断 针对《纽约时报》的报道，马斯克在X平台做出回应，称由于“受污染数据”存在争议...；一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。",
   "newsItems": [
@@ -36,7 +38,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI产业",
       "categoryEn": "AI Industry",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyhps4855359.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyhps4855359.shtml",
+      "titleEn": "Musk Denies Anthropic Cut Off Model Access, Says Dispute Resolved",
+      "summaryEn": "Musk refuted a New York Times report that SpaceX had its access to Anthropic models cut off over improper use, saying SpaceX and Anthropic have resolved their disagreement over model access."
     },
     {
       "title": "马斯克：主动停用Anthropic模型 目前双方争端已解决",
@@ -44,7 +48,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI产业",
       "categoryEn": "AI Industry",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0593744.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0593744.shtml",
+      "titleEn": "Musk: We Voluntarily Stopped Using Anthropic Models; Dispute Now Resolved",
+      "summaryEn": "Responding to a report that SpaceX secretly used Anthropic models to train Grok and lost access, Musk said the dispute over 'contaminated data' has been settled."
     },
     {
       "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
@@ -52,7 +58,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "极客公园",
       "category": "AI应用",
       "categoryEn": "AI Applications",
-      "url": "http://www.geekpark.net/news/376182"
+      "url": "http://www.geekpark.net/news/376182",
+      "titleEn": "Build an App on iPhone in Five Minutes: OpenAI Wants to Say Goodbye to the App Store",
+      "summaryEn": "One long-standing vision of the AI phone is that today's app-store paradigm gives way to AI that creates an app for each person from a single sentence."
     },
     {
       "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
@@ -60,7 +68,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI产业",
       "categoryEn": "AI Industry",
-      "url": "https://www.ithome.com/1/050/061.htm"
+      "url": "https://www.ithome.com/1/050/061.htm",
+      "titleEn": "Report: Musk Used Anthropic Models to Train Grok and Was Banned; SpaceX Staff Permanently Cut Off",
+      "summaryEn": "According to the New York Times, SpaceX engineers secretly used Anthropic's AI models to train Grok; after Anthropic discovered it, access was revoked for hundreds of employees involved in data labeling and model training."
     },
     {
       "title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
@@ -68,10 +78,13 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI芯片",
       "categoryEn": "AI Chips",
-      "url": "https://www.ithome.com/1/050/060.htm"
+      "url": "https://www.ithome.com/1/050/060.htm",
+      "titleEn": "Sony PS6 Chip Reportedly Leaked: AMD RDNA 5 Driver Shows 'ATLite1' at B0 Revision",
+      "summaryEn": "Wccftech reports that Sony's PlayStation 6 chip may already be at a fairly mature stage of development."
     }
   ],
-  "comment": "今天 5 条，方向：AI产业、AI应用、AI芯片；头条是马斯克否认遭Anthropic切断模型访问权限 称争端已解决。"
+  "comment": "今天 5 条，方向：AI产业、AI应用、AI芯片；头条是马斯克否认遭Anthropic切断模型访问权限 称争端已解决。",
+  "commentEn": "Five items today: AI Industry, AI Applications, AI Chips; the lead is Musk denying that Anthropic cut off model access and saying the dispute is resolved."
 },
 {
   "date": "2026-12-30",
