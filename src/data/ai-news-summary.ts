@@ -26,6 +26,54 @@ export interface DailyNewsSummary {
 
 export const dailyNewsSummaries: DailyNewsSummary[] = [
 {
+  "date": "2027-01-02",
+  "title": "AI新闻 | 奕境总经理曾清林谈“L3 自动驾驶” + 第三方开发者让苹果芯片 Mac 时隔多年重获外接… + 美国纽约州通过AI法案 要求发现重大安全事件后7…",
+  "summary": "奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上；自从苹果 2020 年开始逐渐用 Apple Silicon 替代英特尔 CPU 后，苹果就为 macOS 移除了其原生外接显卡的能力（最新 macOS 27 不再支持任何英特尔机型）；美国纽约州负责任人工智能安全与教育法案（RAISE Act）于2025年通过，周五正式生效。",
+  "newsItems": [
+    {
+      "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+      "summary": "奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。",
+      "source": "IT之家",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://www.ithome.com/1/050/843.htm"
+    },
+    {
+      "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
+      "summary": "自从苹果 2020 年开始逐渐用 Apple Silicon 替代英特尔 CPU 后，苹果就为 macOS 移除了其原生外接显卡的能力（最新 macOS 27 不再支持任何英特尔机型）。",
+      "source": "IT之家",
+      "category": "AI芯片",
+      "categoryEn": "AI Chips",
+      "url": "https://www.ithome.com/1/050/841.htm"
+    },
+    {
+      "title": "美国纽约州通过AI法案 要求发现重大安全事件后72小时内上报",
+      "summary": "美国纽约州负责任人工智能安全与教育法案（RAISE Act）于2025年通过，周五正式生效。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9699914.shtml"
+    },
+    {
+      "title": "网络安全从业者：AI网络攻击频繁 应急团队跟不上节奏",
+      "summary": "网络安全从业者表示，人工智能驱动的网络攻击、AI突破线上防御的威胁，正造成服务频繁中断，应急响应团队已经跟不上节奏。",
+      "source": "新浪财经",
+      "category": "AI安全",
+      "categoryEn": "AI Safety",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9667465.shtml"
+    },
+    {
+      "title": "LeCun 又办了个会，ICWM 可一稿多投，不限制 AI 写、AI 审",
+      "summary": "首届国际世界模型大会将于 1 月 9 日晚 8 点截稿，学生中稿可免注册费。 作者丨张岂萍 编辑丨张 驰 最近在 X 上和网友对线的图灵奖得主 Yann LeCun，还有一件事要忙：他参与创办的世界模型大会，已经进入投稿倒计时。今天凌晨，国际世界模型大会（International Conference on World Models，简称 ICWM）官方宣…",
+      "source": "雷锋网",
+      "category": "机器人",
+      "categoryEn": "Robotics",
+      "url": "https://www.leiphone.com/category/academic/oeUzMNFuzuzTLoVR.html"
+    }
+  ],
+  "comment": "今天 5 条，方向：AI安全、AI芯片、机器人；头条是奕境总经理曾清林谈“L3 自动驾驶”。"
+},
+{
   "date": "2027-01-01",
   "title": "AI新闻 | 美国联邦航空管理局达成协议 + Meta首席AI官就失言风波向员工致歉 + 华为昇腾 Atlas 650E 推理提速",
   "summary": "根据协议，美国政府有权获得初创公司Air Space Intelligence至多10%的股份，该公司为空中交通管理工具的供应商；媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应...；华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。",
