@@ -36,7 +36,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI工具",
       "categoryEn": "AI Tools",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnw0704032.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnw0704032.shtml",
+      "titleEn": "FAA Reaches Agreement to Take an Equity Stake in an AI Contractor",
+      "summaryEn": "Under the agreement, the U.S. government may acquire up to a 10% stake in startup Air Space Intelligence, a supplier of air-traffic management tools."
     },
     {
       "title": "Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”",
@@ -44,7 +46,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI动态",
       "categoryEn": "AI Updates",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml",
+      "titleEn": "Meta Chief AI Officer Apologizes to Staff: Humans Are Not \"Stupid or Replaceable\"",
+      "summaryEn": "Citing an internal memo, media reported that Meta Platforms Chief AI Officer Alexandr Wang apologized to employees on Wednesday over controversial remarks made at a private gathering."
     },
     {
       "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
@@ -52,7 +56,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "大模型",
       "categoryEn": "Large Models",
-      "url": "https://www.ithome.com/1/050/668.htm"
+      "url": "https://www.ithome.com/1/050/668.htm",
+      "titleEn": "Huawei Ascend Atlas 650E Boosts Inference: DeepSeek-V4.1-Flash Tops 5,000 tokens/s on One Card, Throughput Up to 81.4%",
+      "summaryEn": "Huawei Computing announced that Atlas 650E is deeply tuned with the DeepInfer operator library, completing deployment and inference optimization for DeepSeek-V4.1-Flash; in 128K-context tests, single-card pure decode throughput exceeded 5,000 tokens/s with average per-token latency as low as 8.1 ms."
     },
     {
       "title": "港大罗平：通用 AI 能当机器人的「大脑」，但谁来教它真正动手？｜GAIR 2026",
@@ -60,7 +66,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "雷锋网",
       "category": "机器人",
       "categoryEn": "Robotics",
-      "url": "https://www.leiphone.com/category/ai/zzUgi0oBSn4MavPO.html"
+      "url": "https://www.leiphone.com/category/ai/zzUgi0oBSn4MavPO.html",
+      "titleEn": "Luo Ping of the University of Hong Kong, China: General AI Can Be a Robot's Brain, but Who Teaches It to Act? | GAIR 2026",
+      "summaryEn": "Real-world interaction data is becoming key to closing the gap between simulation and reality. Without a single example of real-machine training data, can a robot learn complex tasks in the physical world? That is the question Professor Luo Ping of the University of Hong Kong, China and his team have been exploring. At the 9th GAIR Global AI and Robotics Conference in Shenzhen Qianhai on December 18–19, 2026, he addressed the question in the morning session of the Spatial Intelligence and Multimodality forum."
     },
     {
       "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
@@ -68,10 +76,15 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI安全",
       "categoryEn": "AI Safety",
-      "url": "https://www.ithome.com/1/050/664.htm"
+      "url": "https://www.ithome.com/1/050/664.htm",
+      "titleEn": "Apple's $95 Million Siri Privacy Settlement Opens Second Round of Payouts: Usually Under $10 Each",
+      "summaryEn": "Citing 9to5Mac on December 31 Pacific Time, after the first round of payouts earlier this year, Apple has begun a second, smaller round of settlement payments to eligible U.S. users in its $95 million Siri privacy case."
     }
   ],
-  "comment": "今天 5 条，方向：AI工具、AI动态、大模型、机器人；头条是美国联邦航空管理局达成协议。"
+  "comment": "今天 5 条，方向：AI工具、AI动态、大模型、机器人；头条是美国联邦航空管理局达成协议。",
+  "titleEn": "AI News | FAA Deal to Take a Stake in an AI Contractor + Meta Chief AI Officer Apologizes + Huawei Ascend Atlas 650E Speeds Up Inference",
+  "summaryEn": "Under the agreement, the U.S. government could take up to a 10% stake in Air Space Intelligence, a supplier of air-traffic management tools; citing an internal memo, reports said Meta Platforms Chief AI Officer Alexandr Wang apologized to staff over controversial remarks made at a private gathering; and Huawei announced that Atlas 650E, tuned with the DeepInfer operator library, deployed DeepSeek-V4.1-Flash and pushed single-card pure decode throughput past 5,000 tokens/s at 128K context, with average per-token latency down to 8.1 ms.",
+  "commentEn": "Five items today: AI Tools, AI Updates, Large Models, Robotics, and AI Safety; the lead story is the FAA agreement."
 },
 {
   "date": "2026-12-31",
