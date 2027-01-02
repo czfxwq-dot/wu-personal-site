@@ -36,7 +36,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI安全",
       "categoryEn": "AI Safety",
-      "url": "https://www.ithome.com/1/050/843.htm"
+      "url": "https://www.ithome.com/1/050/843.htm",
+      "titleEn": "Yijing GM Zeng Qinglin on L3 Autonomous Driving: Whether Current Models Can Be Upgraded Is for Regulations, Standards and Market-Access Review to Answer",
+      "summaryEn": "Yijing Auto brand general manager Zeng Qinglin posted on Weibo on Dec 31, 2026 that he firmly supports national L3 standards and the market-access framework, while the current priority is improving the capability and safety of L2 assisted driving."
     },
     {
       "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
@@ -44,7 +46,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "IT之家",
       "category": "AI芯片",
       "categoryEn": "AI Chips",
-      "url": "https://www.ithome.com/1/050/841.htm"
+      "url": "https://www.ithome.com/1/050/841.htm",
+      "titleEn": "Third-Party Developers Restore External GPU Support on Apple Silicon Macs After Years; M4 Mac mini with Nvidia RTX PRO 6000 Approaches M5 Ultra",
+      "summaryEn": "After Apple began replacing Intel CPUs with Apple Silicon in 2020, it removed native external GPU support from macOS; the latest macOS 27 no longer supports any Intel models."
     },
     {
       "title": "美国纽约州通过AI法案 要求发现重大安全事件后72小时内上报",
@@ -52,7 +56,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI安全",
       "categoryEn": "AI Safety",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9699914.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9699914.shtml",
+      "titleEn": "New York State Passes AI Law Requiring Reporting of Major Safety Incidents Within 72 Hours",
+      "summaryEn": "New York State's Responsible AI Safety and Education Act (RAISE Act), passed in 2025, formally took effect on Friday."
     },
     {
       "title": "网络安全从业者：AI网络攻击频繁 应急团队跟不上节奏",
@@ -60,7 +66,9 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "新浪财经",
       "category": "AI安全",
       "categoryEn": "AI Safety",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9667465.shtml"
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9667465.shtml",
+      "titleEn": "Cybersecurity Practitioners: AI-Driven Attacks Are Frequent, Response Teams Cannot Keep Up",
+      "summaryEn": "Security practitioners say AI-driven cyberattacks and AI breaking through online defenses are causing frequent service disruptions, and incident-response teams can no longer keep pace."
     },
     {
       "title": "LeCun 又办了个会，ICWM 可一稿多投，不限制 AI 写、AI 审",
@@ -68,10 +76,15 @@ export const dailyNewsSummaries: DailyNewsSummary[] = [
       "source": "雷锋网",
       "category": "机器人",
       "categoryEn": "Robotics",
-      "url": "https://www.leiphone.com/category/academic/oeUzMNFuzuzTLoVR.html"
+      "url": "https://www.leiphone.com/category/academic/oeUzMNFuzuzTLoVR.html",
+      "titleEn": "Yann LeCun Launches Another Conference: ICWM Allows Multiple Submissions and Does Not Restrict AI Writing or AI Reviewing",
+      "summaryEn": "The first International Conference on World Models closes submissions at 8 p.m. on Jan 9, with registration fees waived for accepted student papers."
     }
   ],
-  "comment": "今天 5 条，方向：AI安全、AI芯片、机器人；头条是奕境总经理曾清林谈“L3 自动驾驶”。"
+  "comment": "今天 5 条，方向：AI安全、AI芯片、机器人；头条是奕境总经理曾清林谈“L3 自动驾驶”。",
+  "titleEn": "AI News | Yijing GM on L3 Autonomous Driving + Third-Party Developers Bring External GPUs Back to Apple Silicon Macs + New York State Passes AI Incident Reporting Law",
+  "summaryEn": "Yijing Auto brand general manager Zeng Qinglin wrote on Dec 31 that he supports national L3 standards and market-access review while focusing on improving L2 driver-assistance capability and safety; third-party developers have restored external GPU support on Apple Silicon Macs years after Apple dropped it; and New York State's RAISE Act took effect on Friday.",
+  "commentEn": "Five items today: AI Safety, AI Chips, and Robotics; the lead story is Yijing GM Zeng Qinglin on L3 autonomous driving."
 },
 {
   "date": "2027-01-01",
